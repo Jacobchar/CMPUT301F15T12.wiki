@@ -29,4 +29,28 @@ Terms:
 
  - Category: A group that the item belongs to, for example, books belong to Science Fiction, Fantasy, Romance, Non-Fiction, etc.
 
- - Transaction: Any completed trade, or borrow.
+ - Transaction: Any completed trade, or share of an item.
+
+ - Friend: Anyone an owner has added to a list of people they know
+
+ - Friend List: A list of friends to which friends can be added or removed.
+
+ - Profile: A screen which contains info about a user, such as location and contact information.
+
+ - Contact Information: Information such as phone number, and email about a user.
+
+ - User: An owner or borrower who is using the application.
+
+ - Search: Look up a specific item out of the database.
+
+ - Browse: Look at all items in a category, or all past transactions involving the owner.
+
+ - Notification: A notice to an owner that someone wants to perform a trade.
+ 
+ - Photograph: Optionally attached to any item, they can be optionally deleted and downloaded, they are under 65 536 bytes in size.
+
+ - Sysadmin: User who controls the storage of items on the database.
+
+ - Offline: When there is no internet connection available, any wanted transactions will be applied once internet is again available.
+
+ - Cache: Can browse the inventory of previously viewed friends while offline, as it is saved.
