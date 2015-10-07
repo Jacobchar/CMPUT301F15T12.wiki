@@ -5,29 +5,29 @@ Describe, using detailed textual use cases, the tasks for completing each type o
 Code is required: write mock jUnit tests for your use cases. It should show the intent of the code to implement the use case. Test values, smoke tests are not enough.
 
 Inventory
- Use Case: ViewInventoryAndItems
-Participating Actors: User
-Goal: User views their Inventory and the items within it
-Trigger: User presses the Inventory Button
-Pre-Condition: User has logged in
-Post-Condition: On Success, Inventory is displayed
-Flow:
-1. System loads most recent inventory from the web
-2. System displays inventory for user
-3. User browses and chooses a specific inventory item
-4. System displays specific item for user
-Exceptions
-1. If System is not connected to web
-1.1. System notifies user it is not connected to web
-1.2. System loads inventory from cache
-1.3. System continues to step 2
-Qualities: System updates local cache with information from web if connection is available
-Constraints
-Includes
-Extras
-Related Artifacts: US 1.02.01, US 1.03.01
-Notes
-Open Issues
+Use Case: ViewInventoryAndItems  
+Participating Actors: User  
+Goal: User views their Inventory and the items within it  
+Trigger: User presses the Inventory Button  
+Pre-Condition: User has logged in  
+Post-Condition: On Success, Inventory is displayed  
+Flow:  
+1. System loads most recent inventory from the web  
+2. System displays inventory for user  
+3. User browses and chooses a specific inventory item  
+4. System displays specific item for user  
+Exceptions  
+1. If System is not connected to web  
+1.1. System notifies user it is not connected to web  
+1.2. System loads inventory from cache  
+1.3. System continues to step 2  
+Qualities: System updates local cache with information from web if connection is available  
+Constraints  
+Includes  
+Extras  
+Related Artifacts: US 1.02.01, US 1.03.01  
+Notes  
+Open Issues  
 
 Use Case: AddItemToInventory
 Participating Actors: User
