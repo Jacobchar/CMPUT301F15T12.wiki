@@ -100,30 +100,6 @@ Extras
 Related Artifacts: US 1.01.01, US 1.05.01  
 Notes  
 Open Issues  
-  
-Use Case: ViewInventoryAndItems  
-Participating Actors: User  
-Goal: User views their Inventory and the items within it  
-Trigger: User presses the Inventory Button  
-Pre-Condition: User has logged in  
-Post-Condition: On Success, Inventory is displayed  
-Flow:  
-1. System loads most recent inventory from the web  
-2. System displays inventory for user  
-3. User browses and chooses a specific inventory item  
-4. System displays specific item for user  
-Exceptions:  
-3. If System is not connected to web  
-3.1. System notifies user it is not connected to web  
-3.2. System loads inventory from cache  
-3.3. System continues to step 2  
-Qualities: System loads inventory from an offline cache if there is no connection to the web  
-Constraints  
-Includes  
-Extras  
-Related Artifacts: US 1.02.01, US 1.03.01  
-Notes  
-Open Issues  
 
 Friends
  - 5 cases
