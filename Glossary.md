@@ -56,9 +56,13 @@ Terms:
  - User: An owner or borrower who is using the application.
 
 Similar Products:
+
 http://edmonton.craigslist.ca
+
 http://www.kijiji.ca
+
 http://www.ebay.ca (sort of)
 
 License:
+
 Whatever license we use, info goes here.
