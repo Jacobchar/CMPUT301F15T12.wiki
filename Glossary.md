@@ -28,3 +28,5 @@ Terms:
  - Add: List a new item, placing it in an owner's inventory
 
  - Category: A group that the item belongs to, for example, books belong to Science Fiction, Fantasy, Romance, Non-Fiction, etc.
+
+ - Transaction: Any completed trade, or borrow.
