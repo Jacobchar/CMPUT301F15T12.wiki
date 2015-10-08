@@ -1,4 +1,4 @@
-Terms:
+# Important Terms:
  - Add: List a new item, placing it in an owner's inventory.
 
  - Borrower: Any person who is sharing an item with an owner.
@@ -55,7 +55,7 @@ Terms:
 
  - User: An owner or borrower who is using the application.
 
-Similar Products:
+ # Similar Products:
 
 http://edmonton.craigslist.ca
 
@@ -63,6 +63,6 @@ http://www.kijiji.ca
 
 http://www.ebay.ca (sort of)
 
-License:
+# License:
 
 Whatever license we use, info goes here.
