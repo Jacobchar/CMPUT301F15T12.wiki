@@ -557,15 +557,63 @@ Related : US10.01.01
 
 
 # Offline Behaviour  
-## US09.01.01  
-As an owner, I want to make inventory items while offline, and push changes once I get connectivity.  
+##  Use Case: AddInventoryItemWhileOffline   
+Participating Actors: User   
+Goal: Make inventory items while offline, and push changes once online.       
+Trigger: User makes inventory item while offline    
+Pre-Condition: User has logged in, User is offline   
+Post-Condition: User is able to save item and the data is uploaded next time they’re online
+Flow:   
+1. User selects add new item button    
+2. System shows add new item page    
+3. User fills in the item information and presses save   
+4. App communicates that the user is currently offline, and that the data will not be uploaded until the user comes online   
+5. System uploads the data when the user comes online next   
+Exceptions:    
+Constraints:   
+Includes:  
+Extras:  
+Related Artifacts: US09.01.01  
+Notes:  
+Open Issues:    
 
-## US09.02.01  
-As a borrower, I want to make trades while offline, and push changes online once I get connectivity.
-  
-## US09.03.01  
-As a borrower, I should be able to browse the inventories of friends that I previously looked at. Cache the inventories of the friends.  
+##  Use Case: MakeTradeWhileOffline   
+Participating Actors: User   
+Goal: Make trades while offline, and push changes once online.       
+Trigger: User makes inventory item while offline    
+Pre-Condition: User has logged in, User is offline   
+Post-Condition: User is able to save trade data and the data is uploaded next time they’re online.   
+Flow:   
+1. User makes trade, as specified in User Case OfferTrade       
+2. User submits trade request      
+4. App communicates that the user is currently offline, and that the data will not be uploaded until the user comes online   
+5. System uploads the data when the user comes online next   
+Exceptions:    
+Constraints:   
+Includes:  
+Extras:  
+Related Artifacts: US09.02.01  
+Notes:  
+Open Issues:    
 
+##  Use Case: BrowseFriendsInventoriesWhileOffline  
+Participating Actors: User   
+Goal: Broswe the inventories of friends that I previously looked at.    
+   
+Trigger: User attempts to browse inventory of friend while offline       
+Pre-Condition: User has logged in, User is offline   
+Post-Condition: User is able to browse friend’s inventory while offline       
+Flow:   
+1.  User goes into their saved friends inventories and chooses an inventory   
+2. System opens inventory and allows user to browse   
+Exceptions:  
+2.1 . Inventory of Friend has not yet been cached.    
+Constraints:   
+Includes:  
+Extras:  
+Related Artifacts: US09.03.01  
+Notes:  
+Open Issues:  
   
 # Configuration  
   
