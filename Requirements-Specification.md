@@ -380,48 +380,102 @@ Post-Condition: Owner is notified of a trade
 Flow:  
 1. Borrower creates trade request
 2. System notifies owner of trade request.
-Exceptions  
-Qualities:  
+Exceptions:  
+2.1 Other owner's account isn't valid anymore
+2.2 Item is no longer available  
+Qualities:  Will notify owner when borrower offers a trade.  
 Constraints  
 Includes  
 Extras  
-Related Artifacts: US04.02.01  
+Related Artifacts: US04.02.01   
 Notes  
 Open Issues  
   
 ## Use Case: RespondToTradeRequest  
 Participating Actors: User  
 Goal: User accepts or declines a proposed trade  
-Trigger: User is presented with a pending trade  
-Pre-Condition: User has logged in, Trade exists and is still pending  
-Post-Condition: Trade is either accepted or declined, other user is notified  
+Trigger: User is presented with a pending trade    
+Pre-Condition: User has logged in, Trade exists and is still pending    
+Post-Condition: Trade is either accepted or declined, other user is notified    
 Flow:  
-1. Owner declines or accepts trade request
-2. System notifies other user of owner's decision
-Exceptions:
-2.1 Other owner's account isn't valid anymore
+1. Owner declines or accepts trade request  
+2. If owner has declined, system presents user with option of pursuing counter trade  
+3. User tells system if they want to produce a counter trade  
+3.1 If User wants counter trade, produce new trade request with items of declined trade  
+4. System notifies other user of owner's decision or counter offer  
+Exceptions:  
+2.1 Other owner's account isn't valid anymore  
 2.2 Item is no longer available  
-Qualities: System saves information about the trade 
+Qualities: System saves information about the trade   
 Constraints  
 Includes  
 Extras  
-Related Artifacts:  US04.03.01 
+Related Artifacts:  US04.03.01, US04.04.01
 Notes  
 Open Issues  
 
-## US04.04.01  
-As an owner, upon declining a trade I can offer a counter trade initialized with the items of the declined trade.  
-## US04.05.01  
-As a borrower or owner, when composing a trade or counter-trade I can edit the trade.  
-## US04.06.01  
-As a borrower, when composing a trade or counter-trade I can delete the trade  
-## US04.07.01  
-As an owner, if I accept a trade both parties will be emailed all trade and item information relevant to the trade, as well owner comments for how to continue on with the trade.  
-## US04.08.01  
-As an owner or borrower, I can browse all past and current trades involving me.  
-## US04.09.01  
-As an owner or borrower, I can browse all past and current trades involving me as either borrower or owner. I should look at my trades and trades offered to me.  
 
+
+
+## Use Case: EditTrade   
+Participating Actors: User  
+Goal: User edits a trade   
+Trigger: User clicks edit button on one of their existing trades      
+Pre-Condition: User has logged in, Trade exists, User is owner or borrower on said trade.      
+Post-Condition: Trade is edited.      
+Flow:  
+1. User clicks edit button on one of their existing trades  
+2. System brings user to editable view of their trade   
+3. User edits information about their trade   
+4. User clicks save button  
+5. System saves information, navigates user back to trades screen   
+Exceptions:  
+Qualities: System saves information about the trade   
+Constraints  
+Includes  
+Extras  
+Related Artifacts:  US04.05.01    
+Notes  
+Open Issues  
+
+## Use Case: DeleteTrade      
+Participating Actors: User  
+Goal: User deletes a trade or counter trade   
+Trigger: User clicks edit button on one of their existing trades      
+Pre-Condition: User has logged in, Trade exists, User is owner of said trade or counter trade.  
+Post-Condition: Trade is deleted, other implicated users are notified    
+Flow:  
+1. User clicks edit button on one of their existing trades  
+2. System brings user to editable view of their trade   
+3. User clicks delete button  
+4. System saves information, navigates user back to trades screen    
+5. System alerts any other implicated users of deletion   
+Exceptions:    
+Qualities: System deletes information about trade   
+Constraints  
+Includes  
+Extras  
+Related Artifacts:  US04.05.01, US04.06.01    
+Notes  
+Open Issues  
+
+## Use Case: BrowseTradeHistory      
+Participating Actors: User  
+Goal: User browses past and current trades involving themselves   
+Trigger: User clicks browse trade history button      
+Pre-Condition: User has logged in
+Post-Condition:
+Flow:  
+1. User clicks browse trade history button      
+2. System presents list of past and current trades in which they are involved as borrower or owner  
+Exceptions:    
+Qualities: 
+Constraints  
+Includes  
+Extras  
+Related Artifacts:  US04.08.01, US04.09.01  
+Notes  
+Open Issues  
 
 # Photographs of Items  
   
