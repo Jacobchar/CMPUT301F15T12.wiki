@@ -19,7 +19,7 @@ Flow:
 Exceptions  
 1. If System is not connected to web  
 1.1. System notifies user it is not connected to web  
-1.2. System loads inventory from cache  
+1.2. System loads inventory from local cache  
 1.3. System continues to step 2  
 Qualities: System updates local cache with information from web if connection is available  
 Constraints  
@@ -40,19 +40,24 @@ Flow:
 2. User enters the required information  
 3. System asks user if they want to share the item  
 4. User agrees  
-5. Systems saves the item in the users inventory and displays the item for the user  
+5. System saves the item in the users inventory and uploads inventory changes
+6. System displays the item for the user  
 Exceptions:  
 2. User enters no information  
 2.1. System notifies the user that there was no information entered  
 2.2. System returns User to main inventory page  
 4. User declines to share item  
 4.1. System marks item as private  
-4.2. System continues to 5  
+4.2. System continues to 5
+5. System is not connected to web
+5.1. System notifies user that they are not connected
+5.2. System saves inventory change to local cache
+5.3. Upon connection to web, System uploads local inventory cache to system
 Qualities: System saves a cache of the inventory after an item is added  
 Constraints  
 Includes  
 Extras  
-Related Artifacts: US 1.01.01, US 1.03.01, US 1.06.01  
+Related Artifacts: US 1.01.01, US 1.03.01, US 1.06.01, US 9.01.01  
 Notes  
 Open Issues  
   
@@ -65,12 +70,16 @@ Post-Condition: On Success, the item is updated with the inputted information
 Flow:  
 1. System prompts User to enter new item information    
 2. User enters new Item information  
-3. System updates information for the item  
+3. System updates information for the item and uploads changes to web 
 4. System displays item for User  
 Exceptions  
 2. User does not enter new information  
 2.1. System keeps previously entered information for item  
 2.2. System sends user to the item page  
+3. System is not connected to web
+3.1. System notifies user it is not connected to web
+3.2. System saves edited item in the local cache
+3.3. Upon connection to web, System uploads item changes to web
 Qualities: System saves the new item information  
 Constraints  
 Includes  
@@ -109,9 +118,9 @@ Trigger: User presses the “Search for User” button
 Pre-Condition: User knows the textual username of the Friend they want to follow, User is logged in  
 Post-Condition: User is now viewing the page of another User  
 Flow:  
-1.	 System prompts the User for the username of the Other User they want to find  
-2.	User enters the username for the Other User  
-3.	System searches for the Other User and displays their profile  
+1. System prompts the User for the username of the Other User they want to find  
+2. User enters the username for the Other User  
+3. System searches for the Other User and displays their profile  
 Exceptions:  
 2. User does not enter any name  
 2.1. System notifies the User that they did not enter any name  
@@ -244,7 +253,35 @@ Related Artifacts: US 2.01.01, US 2.05.01
 Notes  
 Open Issues   
    
-Browse Search Inventories of Friends  
+**Browse Search Inventories of Friends**  
+  
+Use Case: BrowseFriendsInventory   
+Participating Actors: User    
+Goal: Look at all the items in a Friends Inventory    
+Trigger: Press the "Inventory" Button on a Friends Profile  
+Pre-Condition:  User is logged in, User is friends with the Other User    
+Post-Condition: User is looking at all the items in a Friends Inventory  
+Flow:    
+1. System loads the Friends Inventory from the web  
+2. System displays the Inventory to the User   
+Exceptions:      
+1. System is not connected to web  
+1.1. System notifies User it is not connected to the web  
+1.2. System loads the Friends Inventory from the Local Cache  
+1.3. System Displays the Inventory to the User  
+   
+1.2. Local Cache has no copy of the Friends Inventory  
+1.2.1. System notifies the User that there is no Local Cache of the Friends Inventory  
+1.2.2. System returns User to the Friends Profile   
+   
+Qualities: Systems saves the Friends Inventory to the local cache upon successful loading from web    
+Constraints    
+Includes    
+Extras    
+Related Artifacts: US 2.05.01, US 9.03.01
+Notes    
+Open Issues    
+
 Use Case: SearchFriendsInventoryByCategory  
 Participating Actors: User  
 Goal: Look at all the items in a particular category in a Friends Inventory  
@@ -252,9 +289,9 @@ Trigger: Press the “Category” button on their Friends Inventory Page
 Pre-Condition:  User is logged in, User is friends with the Other User  
 Post-Condition: User is looking at all the items in the particular category of the Inventory of the Friends  
 Flow:    
-1.	 System displays a list of categories, and requests the User to choose one  
-2.	User chooses a category  
-3.	System displays all the Friends Inventory items that are in that category  
+1. System displays a list of categories, and requests the User to choose one  
+2. User chooses a category  
+3. System displays all the Friends Inventory items that are in that category  
 Exceptions:    
 2. User does not choose a category  
 2.1. System returns the User to their Friends Inventory  
@@ -467,5 +504,4 @@ Extras:
 Related Artifacts:   
 Notes:  
 Open Issues:  
-
 
