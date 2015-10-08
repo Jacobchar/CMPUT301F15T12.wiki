@@ -4,7 +4,7 @@ Describe, using detailed textual use cases, the tasks for completing each type o
 
 Code is required: write mock jUnit tests for your use cases. It should show the intent of the code to implement the use case. Test values, smoke tests are not enough.
 
-**Inventory**  
+****Inventory**  **
 Use Case: ViewInventoryAndItems  
 Participating Actors: User  
 Goal: User views their Inventory and the items within it  
