@@ -177,13 +177,13 @@ Exceptions:
 2. User does not enter a Username or Password  
 2.1. System notifies User that they did not enter sufficient information  
 2.2. System returns to step 1  
-3. System finds a previously created profile with the entered Username  
-3.1 System notifies the User that there is already a profile with the entered Username  
-3.2 System returns to step 1  
-5. User does not enter any information  
-5.1. System notifies the User that they did not enter the required information  
-5.2 System returns to step 4  
-Qualities  
+3. System finds a previously created profile with the entered Username    
+3.1 System notifies the User that there is already a profile with the entered Username    
+3.2 System returns to step 1   
+5. User does not enter any information   
+5.1. System notifies the User that they did not enter the required information   
+5.2 System returns to step 4    
+Qualities    
 Constraints  
 Includes  
 Extras  
@@ -329,6 +329,31 @@ Notes
   
 **Trade with Friends**  
   
+Use Case: OfferTrade
+Participating Actors: User  
+Goal: User offers a trade with a Friend 
+Trigger: User Presses the Trade Button in another Friends Inventory
+Pre-Condition: User has logged in, User is Friends with another User, User is Viewing the Friends Inventory  
+Post-Condition: On Success, a trade request is sent  
+Flow:  
+1. System requests the User to choose the Item(s) they want to recieve from the Friends Inventory and the items they want to give to the Friend    
+2. User chooses the Items(s) they want to recieve and give  
+3. System prompts the User to confirm the Trade request
+4. User Confirms the Trade request
+5. System sends the Trade request to the Friend
+Exceptions   
+2. The User Enters no items to recieve in a trade  
+2.1. System prompts User to confirm that they are recieving nothing in the trade  
+2.2. User confirms  
+2.3. System Continues to Step 3 
+Qualities: System updates local cache with information from web if connection is available  
+Constraints  
+Includes  
+Extras  
+Related Artifacts: US 4.01.01
+Notes  
+Open Issues  
+
 US04.01.01  
 As an borrower, I want to offer a trade with a friend. A trade will consist of an item from the owner's inventory and 0 or more items from the borrower's inventory.  
 US04.02.01  
@@ -504,4 +529,3 @@ Extras:
 Related Artifacts:   
 Notes:  
 Open Issues:  
-
