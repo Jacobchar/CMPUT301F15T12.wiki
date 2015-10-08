@@ -347,12 +347,12 @@ Exceptions
 2.2. User confirms  
 2.3. System Continues to Step 3 
   
-2. The User Enters no items to give in a trade  
-2.1. System prompts User to confirm that they are giving nothing in the trade  
-2.2. User confirms  
-2.3. System Continues to Step 3   
+2. (2) The User Enters no items to give in a trade  
+2.1. (2) System prompts User to confirm that they are giving nothing in the trade  
+2.2. (2) User confirms  
+2.3. (2) System Continues to Step 3   
 
-2.2. User does not confirm
+2.2. (1 & 2) User does not confirm
 2.2.1. System notifies User that the trade is not being created
 2.2.2. System returns User to the Friends Inventory  
 
