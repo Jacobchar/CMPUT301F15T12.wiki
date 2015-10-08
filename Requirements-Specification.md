@@ -403,6 +403,7 @@ Flow:
 3. User tells system if they want to produce a counter trade  
 3.1 If User wants counter trade, produce new trade request with items of declined trade  
 4. System notifies other user of owner's decision or counter offer  
+4.1 If the trade has been accepted, both parties are emailed all trade and item information relevant to the trade, as well owner comments for how to continue on with the trade.  
 Exceptions:  
 2.1 Other owner's account isn't valid anymore  
 2.2 Item is no longer available  
@@ -410,11 +411,9 @@ Qualities: System saves information about the trade
 Constraints  
 Includes  
 Extras  
-Related Artifacts:  US04.03.01, US04.04.01
+Related Artifacts:  US04.03.01, US04.04.01, US04.07.01  
 Notes  
 Open Issues  
-
-
 
 
 ## Use Case: EditTrade   
