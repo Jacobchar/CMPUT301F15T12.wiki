@@ -479,7 +479,6 @@ Open Issues
 # Photographs of Items  
   
 ## Use Case: AttatchPhotoToItem  
-US06.01.01
 Participating Actors: User  
 Goal: User attaches photo to an item that they own  
 Trigger: User clicks “add photo” button on one of their items  
@@ -487,7 +486,7 @@ Pre-Condition: User has logged in, Item the user wants to add photo to exists an
 Post-Condition: On Success, the item is updated with the inputted photo  
 Flow:  
 1.	User presses add photo button on one of their items  
-2.	System presents user with add photo screen  
+2.	System presents user with add photo screen, shows user photo if a photo is already uploaded  
 3.	User chooses photo and uploads it to system  
 4.	System accepts photo if proper conditions met  
 5.	System brings user back to main item screen, shows updated photo  
@@ -499,17 +498,11 @@ Qualities: System attaches photo to item object
 Constraints: User must be owner of specified item  
 Includes:  
 Extras:  
-Related Artifacts: US06.04.01  
+Related Artifacts: US06.01.01, US06.02.01 
 Notes:  
 Open Issues:  
 
-## Use Case: ViewAttatchedItemPhoto  
-US06.02.01 
-Participating Actors: User  
-Goal: User views photo of an item that they own  
- 
 ## Use Case: DeleteItemPhoto  
-US06.03.01 
 Participating Actors: User  
 Goal: User deletes photo attached to item  
 Trigger: User presses the delete photo button in photo editing screen  
@@ -525,12 +518,12 @@ Qualities: System deletes item’s photo
 Constraints  
 Includes  
 Extras  
-Related Artifacts:   
+Related Artifacts:  US06.03.01 
+  
 Notes  
 Open Issues  
 
 ##  Use Case: CheckPhotoSize  
-US06.04.01 
 Participating Actors: System, User  
 Goal: Make sure each receipt image file is under 65536 bytes in size.  
 Trigger: User submits a photo for an item  
@@ -547,14 +540,12 @@ Qualities: System will only accept photos under 65536 bytes in size.
 Constraints: User must be owner of specified item  
 Includes:  
 Extras:  
-Related Artifacts: US06.01.01  
+Related Artifacts: US06.04.01 
 Notes:  
 Open Issues:  
 
 ## US06.05.01  
 As a borrower, if photo downloads are disabled, I want the option of manually choosing inventory photos to download.  
-Related : US10.01.01  
-
 
 # Offline Behaviour  
 ##  Use Case: AddInventoryItemWhileOffline   
@@ -617,8 +608,7 @@ Open Issues:
   
 # Configuration  
   
-## Use Case: SpecifyImageDownloadSettings  
-US10.01.01  
+## Use Case: SpecifyImageDownloadSettings    
 Participating Actors: User  
 Goal: Allow the user to specify if they download images or no  
 Trigger: User clicks the download settings button   
@@ -634,12 +624,11 @@ Qualities: System saves the information, should demonstrate to the user that it 
 Constraints:  
 Includes:  
 Extras:  
-Related Artifacts:   
+Related Artifacts: US10.01.01    
 Notes:  
 Open Issues:   
   
-## Use Case: EditUserProfile 
-US10.02.01   
+## Use Case: EditUserProfile   
 Participating Actors: User  
 Goal: Allow the user to edit their profile  
 Trigger: User clicks the edit profile   
@@ -657,6 +646,6 @@ Qualities: System saves the information, should demonstrate to the user that it 
 Constraints:  
 Includes:  
 Extras:  
-Related Artifacts:   
+Related Artifacts: US10.02.01  
 Notes:  
 Open Issues:  
