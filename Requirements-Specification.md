@@ -242,11 +242,54 @@ Includes
 Extras  
 Related Artifacts: US 2.01.01, US 2.05.01  
 Notes  
-Open Issues  
-  
+Open Issues   
+   
 Browse Search Inventories of Friends  
- - 4 cases
-
+Use Case: SearchFriendsInventoryByCategory  
+Participating Actors: User  
+Goal: Look at all the items in a particular category in a Friends Inventory  
+Trigger: Press the “Category” button on their Friends Inventory Page
+Pre-Condition:  User is logged in, User is friends with the Other User  
+Post-Condition: User is looking at all the items in the particular category of the Inventory of the Friends  
+Flow:    
+1.	 System displays a list of categories, and requests the User to choose one  
+2.	User chooses a category  
+3.	System displays all the Friends Inventory items that are in that category  
+Exceptions:    
+2. User does not choose a category  
+2.1. System returns the User to their Friends Inventory  
+Qualities  
+Constraints    
+Includes    
+Extras    
+Related Artifacts:  US 1.06.01, US 03.01.01, US 3.01.02, US 03.02.01  
+Notes    
+Open Issues    
+  
+Use Case: SearchFriendsInventoryByQuery  
+Participating Actors: User  
+Goal: Look at all the items in a Friends Inventory that fits a textual query  
+Trigger: Press the “Search” button on their Friends Inventory Page  
+Pre-Condition:  User is logged in, User is friends with the Other User  
+Post-Condition: User is looking at all the items that fit the Textual Query  
+Flow:    
+1.	 System prompts the user to enter their query  
+2.	User enters a query to search by  
+3.	System checks their database and returns any items that fit the query  
+Exceptions:     
+2. User does not enter a query  
+2.1. System notifies user they did not enter any query  
+2.2. System returns user to their Friends Inventory  
+3. System is unable to find any items that fit the query  
+3.1. System notifies User that there were no items in the Friends Inventory that fit the query  
+3.2. System returns User to their Friends inventory page  
+Qualities    
+Constraints    
+Includes      
+Extras    
+Related Artifacts:  US 03.01.01, US 3.01.03, US 03.02.01  
+Notes   
+  
 Trade With Friends
  - 9 Cases
 
