@@ -346,6 +346,29 @@ Exceptions
 2.1. System prompts User to confirm that they are recieving nothing in the trade  
 2.2. User confirms  
 2.3. System Continues to Step 3 
+  
+2. The User Enters no items to give in a trade  
+2.1. System prompts User to confirm that they are giving nothing in the trade  
+2.2. User confirms  
+2.3. System Continues to Step 3   
+
+2.2. User does not confirm
+2.2.1. System notifies User that the trade is not being created
+2.2.2. System returns User to the Friends Inventory  
+
+2. User Enters no items to give or revieve in a trade  
+2.1. System notifies user that they did not enter any items in the trade  
+2.2. System returns User to Friends Inventory  
+  
+4. User does not confirm the trade  
+4.1. System notifies the User that the trade is not being created
+4.2. System returns User to Friends Inventory  
+
+5. System is not connected to Web
+5.1. System notifies User that they are not connected to the web
+5.2. System saves the trade to local cache  
+5.3. Upon connection to web, System sends the trade to the other user  
+
 Qualities: System updates local cache with information from web if connection is available  
 Constraints  
 Includes  
