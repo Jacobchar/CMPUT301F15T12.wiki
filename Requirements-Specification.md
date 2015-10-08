@@ -330,14 +330,14 @@ Trigger: User Presses the Trade Button in another Friends Inventory
 Pre-Condition: User has logged in, User is Friends with another User, User is Viewing the Friends Inventory  
 Post-Condition: On Success, a trade request is sent  
 Flow:  
-1. System requests the User to choose the Item(s) they want to recieve from the Friends Inventory and the items they want to give to the Friend    
-2. User chooses the Items(s) they want to recieve and give  
+1. System requests the User to choose the Item(s) they want to receive from the Friends Inventory and the items they want to give to the Friend    
+2. User chooses the Items(s) they want to receive and give  
 3. System prompts the User to confirm the Trade request
 4. User Confirms the Trade request
 5. System sends the Trade request to the Friend
 Exceptions   
-2. The User Enters no items to recieve in a trade  
-2.1. System prompts User to confirm that they are recieving nothing in the trade  
+2. The User Enters no items to receive in a trade  
+2.1. System prompts User to confirm that they are receiving nothing in the trade  
 2.2. User confirms  
 2.3. System Continues to Step 3 
   
@@ -350,7 +350,7 @@ Exceptions
 2.2.1. System notifies User that the trade is not being created
 2.2.2. System returns User to the Friends Inventory  
 
-2. User Enters no items to give or revieve in a trade  
+2. User Enters no items to give or receive in a trade  
 2.1. System notifies user that they did not enter any items in the trade  
 2.2. System returns User to Friends Inventory  
   
@@ -371,12 +371,23 @@ Related Artifacts: US 4.01.01
 Notes  
 Open Issues  
 
-US04.01.01  
-As an borrower, I want to offer a trade with a friend. A trade will consist of an item from the owner's inventory and 0 or more items from the borrower's inventory.  
-US04.02.01  
-As an owner, when a borrower offers a trade I will be notified of the trade.  
-US04.03.01  
-As an owner, I can accept or decline a trade.  
+## Use Case: NotifyOwnerOfTradeRequest  
+Participating Actors: User  
+Goal: As an owner, when a borrower offers a trade I will be notified of the trade.  
+Trigger: Owner gets a trade notification  
+Pre-Condition: User has logged in, Trade exists  
+Post-Condition: Owner is notified of a trade 
+Flow:  
+1. Borrower creates trade request
+2. System notifies owner of trade request.
+Exceptions  
+Qualities:  
+Constraints  
+Includes  
+Extras  
+Related Artifacts: US04.02.01  
+Notes  
+Open Issues  
   
 ## Use Case: RespondToTradeRequest  
 Participating Actors: User  
@@ -385,33 +396,34 @@ Trigger: User is presented with a pending trade
 Pre-Condition: User has logged in, Trade exists and is still pending  
 Post-Condition: Trade is either accepted or declined, other user is notified  
 Flow:  
-
-Exceptions  
-2.  
-Qualities: System saves information for trade  
+1. Owner declines or accepts trade request
+2. System notifies other user of owner's decision
+Exceptions:
+2.1 Other owner's account isn't valid anymore
+2.2 Item is no longer available  
+Qualities: System saves information about the trade 
 Constraints  
 Includes  
 Extras  
-Related Artifacts:   
+Related Artifacts:  US04.03.01 
 Notes  
 Open Issues  
 
-US04.04.01  
+## US04.04.01  
 As an owner, upon declining a trade I can offer a counter trade initialized with the items of the declined trade.  
-US04.05.01  
+## US04.05.01  
 As a borrower or owner, when composing a trade or counter-trade I can edit the trade.  
-US04.06.01  
+## US04.06.01  
 As a borrower, when composing a trade or counter-trade I can delete the trade  
-US04.07.01  
+## US04.07.01  
 As an owner, if I accept a trade both parties will be emailed all trade and item information relevant to the trade, as well owner comments for how to continue on with the trade.  
-US04.08.01  
+## US04.08.01  
 As an owner or borrower, I can browse all past and current trades involving me.  
-US04.09.01  
+## US04.09.01  
 As an owner or borrower, I can browse all past and current trades involving me as either borrower or owner. I should look at my trades and trades offered to me.  
 
 
 # Photographs of Items  
- 
   
 ## Use Case: AttatchPhotoToItem  
 US06.01.01
