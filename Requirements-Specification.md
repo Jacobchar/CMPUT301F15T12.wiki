@@ -4,7 +4,7 @@ Describe, using detailed textual use cases, the tasks for completing each type o
 
 Code is required: write mock jUnit tests for your use cases. It should show the intent of the code to implement the use case. Test values, smoke tests are not enough.
 
-Inventory
+Inventory  
 Use Case: ViewInventoryAndItems  
 Participating Actors: User  
 Goal: User views their Inventory and the items within it  
@@ -100,11 +100,151 @@ Extras
 Related Artifacts: US 1.01.01, US 1.05.01  
 Notes  
 Open Issues  
-
-Friends
- - 5 cases
-
-Browse Search Inventories of Friends
+  
+Friends  
+ Use Case: SearchForUser  
+Participating Actors: User    
+Goal: User can easily see the trades and inventory of another user  
+Trigger: User presses the “Search for User” button   
+Pre-Condition: User knows the textual username of the Friend they want to follow, User is logged in  
+Post-Condition: User is now viewing the page of another User  
+Flow:  
+1.	 System prompts the User for the username of the Other User they want to find  
+2.	User enters the username for the Other User  
+3.	System searches for the Other User and displays their profile  
+Exceptions:  
+2. User does not enter any name  
+2.1. System notifies the User that they did not enter any name  
+2.2. System returns the User to the previous page  
+3. System does not find any User with the entered username  
+3.1. System notifies the User that they were unable to find any Other User with the username  
+3.2. System returns the User to the previous page  
+Qualities  
+Constraints  
+Includes  
+Extras  
+Related Artifacts: US 2.01.01, US 2.05.01  
+Notes  
+Open Issues  
+  
+Use Case: AddFriend  
+Participating Actors: User  
+Goal: User adds another User   
+Trigger: User presses the “Add as Friend” button  on another Users Page  
+Pre-Condition: User had navigated to another Users page, User is logged in  
+Post-Condition: User is now Friends with the other user, and can track their trades and inventory  
+Flow:   
+1.	 System asks User to confirm adding the Other User as a Friend  
+2.	User confirms that they want to add the Other User as a Friend  
+3.	System adds the Other User to the Users Friends List and notifies User that it has added  
+4.	System displays the new Friends profile  
+Exceptions:  
+2. User does not confirm that they want to add the Other User as a friend  
+2.1. System returns the user to the Other Users profile  
+Qualities  
+Constraints  
+Includes  
+Extras  
+Related Artifacts: US 2.02.01, US 2.05.01  
+Notes  
+Open Issues  
+  
+Use Case: CreateProfile  
+Participating Actors: User  
+Goal: User creates a profile with login information, to save their contact and location information, as well as let others view their information and inventory  
+Trigger: User presses the “Create Profile” button on the login screen   
+Pre-Condition: User has not created a profile before  
+Post-Condition: User is now viewing their created profile  
+Flow:  
+1.	System prompts User to enter a Username and password  
+2.	User enters a Username and password  
+3.	System verifies the Username and password  
+4.	System prompts User to enter Contact and location Information  
+5.	User enters information  
+6.	System save the information in the Users profile  
+7.	System notifies User that they have created a profile  
+8.	System displays the Users profile to them  
+Exceptions:  
+2. User does not enter a Username or Password  
+2.1. System notifies User that they did not enter sufficient information  
+2.2. System returns to step 1  
+3. System finds a previously created profile with the entered Username  
+3.1 System notifies the User that there is already a profile with the entered Username  
+3.2 System returns to step 1  
+5. User does not enter any information  
+5.1. System notifies the User that they did not enter the required information  
+5.2 System returns to step 4  
+Qualities  
+Constraints  
+Includes  
+Extras  
+Related Artifacts: US 2.04.01  
+Notes  
+Open Issues  
+  
+Use Case: ViewOwnProfile  
+Participating Actors: User  
+Goal: User can see their own profile  
+Trigger: User presses the “My Profile” button   
+Pre-Condition: User is logged in  
+Post-Condition: User is now viewing their own profile  
+Flow:  
+1. System prompts the User for the username of the Other User they want to find  
+2. User enters the username for the Other User  
+3. System searches for the Other User and displays their profile  
+Exceptions:  
+Qualities  
+Constraints  
+Includes  
+Extras  
+Related Artifacts: US 2.04.01  
+Notes  
+Open Issues  
+  
+Use Case: RemoveFriend  
+Participating Actors: User  
+Goal: User removes a Friend from their Friends list  
+Trigger: User presses the “Remove as Friend” button on the Other Users profile  
+Pre-Condition: User is logged in, the Other User is in their Friends list  
+Post-Condition: User is no longer Friends with the Other User  
+Flow:  
+1.	System asks User to confirm that they want to remove the User from their friends list  
+2.	User confirms that they want to remove the Friend  
+3.	System removes the User from their friends list and notifies the User  
+4.	System returns the User to the Other Users profile  
+Exceptions:  
+2. User does not confirm that they want to remove the Friend  
+2.1 System returns to the Other Users profile    
+Qualities    
+Constraints  
+Includes  
+Extras  
+Related Artifacts: US 2.03.01, US 2.05.01  
+Notes  
+Open Issues  
+  
+Use Case: TrackOtherUser  
+Participating Actors: User  
+Goal: User is able to track the profile of another User  
+Trigger: User presses the “Track User” button on the Other Users profile  
+Pre-Condition: User is logged in, User has navigated to the Other Users Profile  
+Post-Condition: User is now tracking the Other User  
+Flow:  
+1. System asks the User to confirm that they want to track the Other User  
+2. User confirms that they want to track the Other User  
+3. System adds the Other User to the Users Tracked Users list  
+4. System notifies the User that the Other User has been added to the Tracked Users list  
+5. System returns the User to the Other Users profile  
+Exceptions:  
+Qualities  
+Constraints  
+Includes  
+Extras  
+Related Artifacts: US 2.01.01, US 2.05.01  
+Notes  
+Open Issues  
+  
+Browse Search Inventories of Friends  
  - 4 cases
 
 Trade With Friends
