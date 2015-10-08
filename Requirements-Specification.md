@@ -290,14 +290,175 @@ Extras
 Related Artifacts:  US 03.01.01, US 3.01.03, US 03.02.01  
 Notes   
   
-Trade With Friends
- - 9 Cases
+Trade with Friends
+US04.01.01
+As an borrower, I want to offer a trade with a friend. A trade will consist of an item from the owner's inventory and 0 or more items from the borrower's inventory.
+US04.02.01
+As an owner, when a borrower offers a trade I will be notified of the trade.
+US04.03.01
+As an owner, I can accept or decline a trade.
+Use Case: RespondToTradeRequest
+Participating Actors: User
+Goal: User accepts or declines a proposed trade
+Trigger: User is presented with a pending trade
+Pre-Condition: User has logged in, Trade exists and is still pending
+Post-Condition: Trade is either accepted or declined, other user is notified
+Flow:
+
+Exceptions
+2.
+Qualities: System saves information for trade
+Constraints
+Includes
+Extras
+Related Artifacts: 
+Notes
+Open Issues
+
+US04.04.01
+As an owner, upon declining a trade I can offer a counter trade initialized with the items of the declined trade.
+US04.05.01
+As a borrower or owner, when composing a trade or counter-trade I can edit the trade.
+US04.06.01
+As a borrower, when composing a trade or counter-trade I can delete the trade
+US04.07.01
+As an owner, if I accept a trade both parties will be emailed all trade and item information relevant to the trade, as well owner comments for how to continue on with the trade.
+US04.08.01
+As an owner or borrower, I can browse all past and current trades involving me.
+US04.09.01
+As an owner or borrower, I can browse all past and current trades involving me as either borrower or owner. I should look at my trades and trades offered to me.
+
 
 Photographs of Items
- - 5 cases
+US06.01.01
+Use Case: AttatchPhotoToItem
+Participating Actors: User
+Goal: User attaches photo to an item that they own
+Trigger: User clicks “add photo” button on one of their items
+Pre-Condition: User has logged in, Item the user wants to add photo to exists and is owned by the user
+Post-Condition: On Success, the item is updated with the inputted photo
+Flow:
+1.	User presses add photo button on one of their items
+2.	System presents user with add photo screen
+3.	User chooses photo and uploads it to system
+4.	System accepts photo if proper conditions met
+5.	System brings user back to main item screen, shows updated photo
+Exceptions:
+2. Photo is not in a valid format (ie. is a .txt file)
+2.1 No photo is presented to the system
+2.3 Photo exceeds 65536 bytes in size.
+Qualities: System attaches photo to item object
+Constraints: User must be owner of specified item
+Includes:
+Extras:
+Related Artifacts: US06.04.01
+Notes:
+Open Issues:
+
+US06.02.01 **
+Use Case: ViewAttatchedItemPhoto
+Participating Actors: User
+Goal: User views photo of an item that they own
+
+US06.03.01
+Use Case: DeleteItemPhoto
+Participating Actors: User
+Goal: User deletes photo attached to item
+Trigger: User presses the delete photo button in photo editing screen
+Pre-Condition: User has logged in, Item the user wants to edit exists, User owns the item, item has a photo uploaded to the system
+Post-Condition: On Success, the item’s photo is deleted
+Flow:
+1.	User clicks delete photo button
+2.	 System removes photo
+3.	System reloads page and shows user that photo has been deleted
+Exceptions
+2. Item doesn’t currently have a photo 
+Qualities: System deletes item’s photo
+Constraints
+Includes
+Extras
+Related Artifacts: 
+Notes
+Open Issues
+
+US06.04.01 **
+Use Case: CheckPhotoSize
+Participating Actors: System, User
+Goal: Make sure each receipt image file is under 65536 bytes in size.
+Trigger: User submits a photo for an item
+Pre-Condition: User has logged in, Item the user wants to add photo to exists and is owned by the user, user has submitted the photo
+Post-Condition: If it is the correct size, system allows photo to be uploaded, if not, the system will complain to the user
+Flow:
+1.	User submits photo to system
+2.	System checks the size of photo
+3.	System displays to user if the photo is accepted or not
+Exceptions:
+2. Photo is not in a valid format (ie. is a .txt file)
+2.1 No photo is presented to the system
+Qualities: System will only accept photos under 65536 bytes in size.
+Constraints: User must be owner of specified item
+Includes:
+Extras:
+Related Artifacts: US06.01.01
+Notes:
+Open Issues:
+
+US06.05.01
+As a borrower, if photo downloads are disabled, I want the option of manually choosing inventory photos to download.
+Related : US10.01.01
+
 
 Offline Behaviour
- - 3 cases
+US09.01.01
+As an owner, I want to make inventory items while offline, and push changes once I get connectivity.
+US09.02.01
+As a borrower, I want to make trades while offline, and push changes online once I get connectivity.
+US09.03.01
+As a borrower, I should be able to browse the inventories of friends that I previously looked at. Cache the inventories of the friends.
+
 
 Configuration
- - 2 cases
+US10.01.01
+Use Case: SpecifyImageDownloadSettings
+Participating Actors: User
+Goal: Allow the user to specify if they download images or no
+Trigger: User clicks the download settings button 
+Pre-Condition: User is logged in, and in settings screen
+Post-Condition: On success, settings choice is saved and implemented
+Flow:
+1.	User chooses download settings button
+2.	System asks user if they would like to automatically download images, or not
+3.	User makes a choice, submits it to system
+4.	System implements the choice, demonstrates to the user that it has save their choice
+Exceptions: 
+Qualities: System saves the information, should demonstrate to the user that it has done so (with a dialog box or something similar)
+Constraints:
+Includes:
+Extras:
+Related Artifacts: 
+Notes:
+Open Issues: 
+
+US10.02.01
+Use Case: EditUserProfile
+Participating Actors: User
+Goal: Allow the user to edit their profile
+Trigger: User clicks the edit profile 
+Pre-Condition: User is logged in, and in settings screen
+Post-Condition: On success, new profile changes are saved
+Flow:
+1.	User chooses edit profile button
+2.	System presents an editable version of that user’s profile to the user
+3.	User makes changes to their profile
+4.	User clicks save button
+5.	System saves the profile changes
+6.	System demonstrates that the changes have been saved
+Exceptions: 
+Qualities: System saves the information, should demonstrate to the user that it has done so (with a dialog box or something similar)
+Constraints:
+Includes:
+Extras:
+Related Artifacts: 
+Notes:
+Open Issues:
+
