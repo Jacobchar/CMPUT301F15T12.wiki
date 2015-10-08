@@ -1,11 +1,5 @@
-From eclass:
-
-Describe, using detailed textual use cases, the tasks for completing each type of entry. For each user story in the project description, add a reasonable set of verifying tests. For easier reference (such as in planning), number the use cases and user stories. This information will likely evolve and should be maintained up-to-date in your team wiki. A "surprise" change will be introduced after project part 2.
-
-Code is required: write mock jUnit tests for your use cases. It should show the intent of the code to implement the use case. Test values, smoke tests are not enough.
-
-**Inventory**  
-Use Case: ViewInventoryAndItems  
+# Inventory
+## Use Case: ViewInventoryAndItems  
 Participating Actors: User  
 Goal: User views their Inventory and the items within it  
 Trigger: User presses the Inventory Button  
@@ -29,7 +23,7 @@ Related Artifacts: US 1.02.01, US 1.03.01
 Notes  
 Open Issues  
   
-Use Case: AddItemToInventory  
+## Use Case: AddItemToInventory  
 Participating Actors: User  
 Goal: User adds an Item to their inventory  
 Trigger: User presses the add Item button in their inventory  
@@ -61,7 +55,7 @@ Related Artifacts: US 1.01.01, US 1.03.01, US 1.06.01, US 9.01.01
 Notes  
 Open Issues  
   
-Use Case: EditInventoryItem  
+## Use Case: EditInventoryItem  
 Participating Actors: User  
 Goal: User edits the information of a particular item in their inventory  
 Trigger: User presses the edit button after navigating to an item  
@@ -88,7 +82,7 @@ Related Artifacts: US 1.01.01, US 1.04.01
 Notes  
 Open Issues  
 
-Use Case: DeleteItemFromInventory  
+## Use Case: DeleteItemFromInventory  
 Participating Actors: User  
 Goal: User removes an item from their inventory  
 Trigger: User presses the delete button on an item page  
@@ -110,8 +104,8 @@ Related Artifacts: US 1.01.01, US 1.05.01
 Notes  
 Open Issues  
   
-**Friends**  
-Use Case: SearchForUser  
+# Friends
+## Use Case: SearchForUser  
 Participating Actors: User    
 Goal: User can easily see the trades and inventory of another user  
 Trigger: User presses the “Search for User” button   
@@ -136,7 +130,7 @@ Related Artifacts: US 2.01.01, US 2.05.01
 Notes  
 Open Issues  
   
-Use Case: AddFriend  
+## Use Case: AddFriend  
 Participating Actors: User  
 Goal: User adds another User   
 Trigger: User presses the “Add as Friend” button  on another Users Page  
@@ -158,7 +152,7 @@ Related Artifacts: US 2.02.01, US 2.05.01
 Notes  
 Open Issues  
   
-Use Case: CreateProfile  
+## Use Case: CreateProfile  
 Participating Actors: User  
 Goal: User creates a profile with login information, to save their contact and location information, as well as let others view their information and inventory  
 Trigger: User presses the “Create Profile” button on the login screen   
@@ -191,7 +185,7 @@ Related Artifacts: US 2.04.01
 Notes  
 Open Issues  
   
-Use Case: ViewOwnProfile  
+## Use Case: ViewOwnProfile  
 Participating Actors: User  
 Goal: User can see their own profile  
 Trigger: User presses the “My Profile” button   
@@ -210,7 +204,7 @@ Related Artifacts: US 2.04.01
 Notes  
 Open Issues  
   
-Use Case: RemoveFriend  
+## Use Case: RemoveFriend  
 Participating Actors: User  
 Goal: User removes a Friend from their Friends list  
 Trigger: User presses the “Remove as Friend” button on the Other Users profile  
@@ -232,7 +226,7 @@ Related Artifacts: US 2.03.01, US 2.05.01
 Notes  
 Open Issues  
   
-Use Case: TrackOtherUser  
+## Use Case: TrackOtherUser  
 Participating Actors: User  
 Goal: User is able to track the profile of another User  
 Trigger: User presses the “Track User” button on the Other Users profile  
@@ -253,9 +247,9 @@ Related Artifacts: US 2.01.01, US 2.05.01
 Notes  
 Open Issues   
    
-**Browse Search Inventories of Friends**  
+# Browse Search Inventories of Friends
   
-Use Case: BrowseFriendsInventory   
+## Use Case: BrowseFriendsInventory   
 Participating Actors: User    
 Goal: Look at all the items in a Friends Inventory    
 Trigger: Press the "Inventory" Button on a Friends Profile  
@@ -282,7 +276,7 @@ Related Artifacts: US 2.05.01, US 9.03.01
 Notes    
 Open Issues    
 
-Use Case: SearchFriendsInventoryByCategory  
+## Use Case: SearchFriendsInventoryByCategory  
 Participating Actors: User  
 Goal: Look at all the items in a particular category in a Friends Inventory  
 Trigger: Press the “Category” button on their Friends Inventory Page
@@ -303,7 +297,7 @@ Related Artifacts:  US 1.06.01, US 03.01.01, US 3.01.02, US 03.02.01
 Notes    
 Open Issues    
   
-Use Case: SearchFriendsInventoryByQuery  
+## Use Case: SearchFriendsInventoryByQuery  
 Participating Actors: User  
 Goal: Look at all the items in a Friends Inventory that fits a textual query  
 Trigger: Press the “Search” button on their Friends Inventory Page  
@@ -327,9 +321,9 @@ Extras
 Related Artifacts:  US 03.01.01, US 3.01.03, US 03.02.01  
 Notes   
   
-**Trade with Friends**  
+# Trade with Friends  
   
-Use Case: OfferTrade
+## Use Case: OfferTrade
 Participating Actors: User  
 Goal: User offers a trade with a Friend 
 Trigger: User Presses the Trade Button in another Friends Inventory
@@ -384,7 +378,7 @@ As an owner, when a borrower offers a trade I will be notified of the trade.
 US04.03.01  
 As an owner, I can accept or decline a trade.  
   
-Use Case: RespondToTradeRequest  
+## Use Case: RespondToTradeRequest  
 Participating Actors: User  
 Goal: User accepts or declines a proposed trade  
 Trigger: User is presented with a pending trade  
@@ -416,10 +410,11 @@ US04.09.01
 As an owner or borrower, I can browse all past and current trades involving me as either borrower or owner. I should look at my trades and trades offered to me.  
 
 
-**Photographs of Items**  
+# Photographs of Items  
  
-US06.01.01  
-Use Case: AttatchPhotoToItem  
+  
+## Use Case: AttatchPhotoToItem  
+US06.01.01
 Participating Actors: User  
 Goal: User attaches photo to an item that they own  
 Trigger: User clicks “add photo” button on one of their items  
@@ -443,13 +438,13 @@ Related Artifacts: US06.04.01
 Notes:  
 Open Issues:  
 
-US06.02.01 **  
-Use Case: ViewAttatchedItemPhoto  
+## Use Case: ViewAttatchedItemPhoto  
+US06.02.01 
 Participating Actors: User  
 Goal: User views photo of an item that they own  
-
-US06.03.01  
-Use Case: DeleteItemPhoto  
+ 
+## Use Case: DeleteItemPhoto  
+US06.03.01 
 Participating Actors: User  
 Goal: User deletes photo attached to item  
 Trigger: User presses the delete photo button in photo editing screen  
@@ -469,8 +464,8 @@ Related Artifacts:
 Notes  
 Open Issues  
 
-US06.04.01 ?*  
-Use Case: CheckPhotoSize  
+##  Use Case: CheckPhotoSize  
+US06.04.01 
 Participating Actors: System, User  
 Goal: Make sure each receipt image file is under 65536 bytes in size.  
 Trigger: User submits a photo for an item  
@@ -491,26 +486,26 @@ Related Artifacts: US06.01.01
 Notes:  
 Open Issues:  
 
-US06.05.01  
+## US06.05.01  
 As a borrower, if photo downloads are disabled, I want the option of manually choosing inventory photos to download.  
 Related : US10.01.01  
 
 
-**Offline Behaviour**  
-US09.01.01  
+# Offline Behaviour  
+## US09.01.01  
 As an owner, I want to make inventory items while offline, and push changes once I get connectivity.  
 
-US09.02.01  
+## US09.02.01  
 As a borrower, I want to make trades while offline, and push changes online once I get connectivity.
   
-US09.03.01  
+## US09.03.01  
 As a borrower, I should be able to browse the inventories of friends that I previously looked at. Cache the inventories of the friends.  
 
   
-**Configuration**   
+# Configuration  
   
+## Use Case: SpecifyImageDownloadSettings  
 US10.01.01  
-Use Case: SpecifyImageDownloadSettings  
 Participating Actors: User  
 Goal: Allow the user to specify if they download images or no  
 Trigger: User clicks the download settings button   
@@ -530,8 +525,8 @@ Related Artifacts:
 Notes:  
 Open Issues:   
   
-US10.02.01  
-Use Case: EditUserProfile  
+## Use Case: EditUserProfile 
+US10.02.01   
 Participating Actors: User  
 Goal: Allow the user to edit their profile  
 Trigger: User clicks the edit profile   
