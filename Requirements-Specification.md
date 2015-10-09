@@ -544,8 +544,28 @@ Related Artifacts: US06.04.01
 Notes:  
 Open Issues:  
 
-## US06.05.01  
-As a borrower, if photo downloads are disabled, I want the option of manually choosing inventory photos to download.  
+##  Use Case: ManuallyDownloadPhotos    
+Participating Actors: User  
+Goal: As a borrower, if photo downloads are disabled, I want the option of manually choosing inventory photos to download.  
+Trigger: User clicks on a photo to download     
+Pre-Condition: User has logged in, User has automatic photo download disabled   
+Post-Condition: If the photo exists, photo gets downloaded for the user      
+Flow:  
+1.User clicks on valid photo     
+2.System ask user if they’d like to download the photo in a dialog    
+3.User responds yes or no to the dialog   
+3.1 If yes, system downloads photo for user    
+3.2 After download, photo is displayed for user    
+Exceptions:   
+2. No photo is available to download     
+2.1 User is not connected to internet   
+Qualities: System will download photo for user while photo downloads are disabled.    
+Constraints: User must be connected to the internet, photo must be available     
+Includes:  
+Extras:  
+Related Artifacts: US06.05.01  
+Notes:    
+Open Issues:    
 
 # Offline Behaviour  
 ##  Use Case: AddInventoryItemWhileOffline   
