@@ -544,7 +544,7 @@ Related Artifacts: US06.04.01
 Notes:  
 Open Issues:  
 
-##  Use Case: ManuallyDownloadPhotos    
+##  Use Case: ManuallyDownloadPhotos   
 Participating Actors: User  
 Goal: As a borrower, if photo downloads are disabled, I want the option of manually choosing inventory photos to download.  
 Trigger: User clicks on a photo to download     
