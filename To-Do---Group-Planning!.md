@@ -1,0 +1,32 @@
+# Meetings
+## We should have weekly, scheduled meetings. 
+When would everyone be free during the week for a consistent, weekly meeting?   
+Here's an example of "meeting notes" from a team a few years ago:   
+https://github.com/CMPUT301W14T05/Team5GeoTopics/wiki/Meeting-Notes   
+
+## Times that work for us => FILL THIS OUT  
+Victoria: Mondays or Fridays anytime after 2pm, Thursdays 2-5pm.  
+Jake:   
+Dominic:   
+Mason:  
+David:   
+Ben:  
+
+# TA Feedback  
+Here's another interesting link. We could avoid some of the pitfalls other people fell for.   
+https://github.com/CMPUT301W14T3/Group-Project/wiki/TA-Feedback   
+
+# What does everyone want to work on?
+Does anyone have a strong pull for what they'd like to work on? We should definitely all work on every aspect of the project, but maybe there's something you want to work with a bit more. This is also so we can start working, and make sure we're all not working in the same files, etc.    
+
+Ideas: Saving/Data Retention, User Interface Design, Junit Testing, General Java Code, UML Diagrams, Caches & Offline functionality, ElasticSearch, ??   
+
+We might just have to break this up, in the future, by assigning use cases individually.  
+
+# Comments on this? => FILL THIS OUT   
+Victoria:   
+Jake:    
+Dominic:   
+Mason:   
+David:  
+Ben:   
