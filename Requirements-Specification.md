@@ -1,5 +1,5 @@
-# Inventory
-## Use Case: ViewInventoryAndItems  
+# 1. Inventory
+## Use Case 1.1: ViewInventoryAndItems  
 Participating Actors: User  
 Goal: User views their Inventory and the items within it  
 Trigger: User presses the Inventory Button  
@@ -23,7 +23,7 @@ Related Artifacts: US 1.02.01, US 1.03.01
 Notes  
 Open Issues  
   
-## Use Case: AddItemToInventory  
+## Use Case 1.2: AddItemToInventory  
 Participating Actors: User  
 Goal: User adds an Item to their inventory  
 Trigger: User presses the add Item button in their inventory  
@@ -55,7 +55,7 @@ Related Artifacts: US 1.01.01, US 1.03.01, US 1.06.01, US 9.01.01
 Notes  
 Open Issues  
   
-## Use Case: EditInventoryItem  
+## Use Case 1.3: EditInventoryItem  
 Participating Actors: User  
 Goal: User edits the information of a particular item in their inventory  
 Trigger: User presses the edit button after navigating to an item  
@@ -82,7 +82,7 @@ Related Artifacts: US 1.01.01, US 1.04.01
 Notes  
 Open Issues  
 
-## Use Case: DeleteItemFromInventory  
+## Use Case 1.4: DeleteItemFromInventory  
 Participating Actors: User  
 Goal: User removes an item from their inventory  
 Trigger: User presses the delete button on an item page  
@@ -104,8 +104,8 @@ Related Artifacts: US 1.01.01, US 1.05.01
 Notes  
 Open Issues  
   
-# Friends
-## Use Case: SearchForUser  
+# 2. Friends
+## Use Case 2.1: SearchForUser  
 Participating Actors: User    
 Goal: User can easily see the trades and inventory of another user  
 Trigger: User presses the “Search for User” button   
@@ -130,7 +130,7 @@ Related Artifacts: US 2.01.01, US 2.05.01
 Notes  
 Open Issues  
   
-## Use Case: AddFriend  
+## Use Case 2.2: AddFriend  
 Participating Actors: User  
 Goal: User adds another User   
 Trigger: User presses the “Add as Friend” button  on another Users Page  
@@ -152,7 +152,7 @@ Related Artifacts: US 2.02.01, US 2.05.01
 Notes  
 Open Issues  
   
-## Use Case: CreateProfile  
+## Use Case 2.3: CreateProfile  
 Participating Actors: User  
 Goal: User creates a profile with login information, to save their contact and location information, as well as let others view their information and inventory  
 Trigger: User presses the “Create Profile” button on the login screen   
@@ -185,7 +185,7 @@ Related Artifacts: US 2.04.01
 Notes  
 Open Issues  
   
-## Use Case: ViewOwnProfile  
+## Use Case 2.4: ViewOwnProfile  
 Participating Actors: User  
 Goal: User can see their own profile  
 Trigger: User presses the “My Profile” button   
@@ -204,7 +204,7 @@ Related Artifacts: US 2.04.01
 Notes  
 Open Issues  
   
-## Use Case: RemoveFriend  
+## Use Case 2.5: RemoveFriend  
 Participating Actors: User  
 Goal: User removes a Friend from their Friends list  
 Trigger: User presses the “Remove as Friend” button on the Other Users profile  
@@ -226,7 +226,7 @@ Related Artifacts: US 2.03.01, US 2.05.01
 Notes  
 Open Issues  
   
-## Use Case: TrackOtherUser  
+## Use Case 2.6: TrackOtherUser  
 Participating Actors: User  
 Goal: User is able to track the profile of another User  
 Trigger: User presses the “Track User” button on the Other Users profile  
@@ -247,9 +247,9 @@ Related Artifacts: US 2.01.01, US 2.05.01
 Notes  
 Open Issues   
    
-# Browse Search Inventories of Friends
+# 3. Browse Search Inventories of Friends
   
-## Use Case: BrowseFriendsInventory   
+## Use Case 3.1: BrowseFriendsInventory   
 Participating Actors: User    
 Goal: Look at all the items in a Friends Inventory    
 Trigger: Press the "Inventory" Button on a Friends Profile  
@@ -276,7 +276,7 @@ Related Artifacts: US 2.05.01, US 9.03.01
 Notes    
 Open Issues    
 
-## Use Case: SearchFriendsInventoryByCategory  
+## Use Case 3.2: SearchFriendsInventoryByCategory  
 Participating Actors: User  
 Goal: Look at all the items in a particular category in a Friends Inventory  
 Trigger: Press the “Category” button on their Friends Inventory Page
@@ -297,7 +297,7 @@ Related Artifacts:  US 1.06.01, US 03.01.01, US 3.01.02, US 03.02.01
 Notes    
 Open Issues    
   
-## Use Case: SearchFriendsInventoryByQuery  
+## Use Case 3.3: SearchFriendsInventoryByQuery  
 Participating Actors: User  
 Goal: Look at all the items in a Friends Inventory that fits a textual query  
 Trigger: Press the “Search” button on their Friends Inventory Page  
@@ -321,9 +321,9 @@ Extras
 Related Artifacts:  US 03.01.01, US 3.01.03, US 03.02.01  
 Notes   
   
-# Trade with Friends  
+# 4. Trade with Friends  
   
-## Use Case: OfferTrade
+## Use Case 4.1: OfferTrade
 Participating Actors: User  
 Goal: User offers a trade with a Friend 
 Trigger: User Presses the Trade Button in another Friends Inventory
@@ -371,7 +371,7 @@ Related Artifacts: US 4.01.01
 Notes  
 Open Issues  
 
-## Use Case: NotifyOwnerOfTradeRequest  
+## Use Case 4.2: NotifyOwnerOfTradeRequest  
 Participating Actors: User  
 Goal: As an owner, when a borrower offers a trade I will be notified of the trade.  
 Trigger: Owner gets a trade notification  
@@ -391,7 +391,7 @@ Related Artifacts: US04.02.01
 Notes  
 Open Issues  
   
-## Use Case: RespondToTradeRequest  
+## Use Case 4.3: RespondToTradeRequest  
 Participating Actors: User  
 Goal: User accepts or declines a proposed trade  
 Trigger: User is presented with a pending trade    
@@ -416,7 +416,7 @@ Notes
 Open Issues  
 
 
-## Use Case: EditTrade   
+## Use Case 4.4: EditTrade   
 Participating Actors: User  
 Goal: User edits a trade   
 Trigger: User clicks edit button on one of their existing trades      
@@ -437,7 +437,7 @@ Related Artifacts:  US04.05.01
 Notes  
 Open Issues  
 
-## Use Case: DeleteTrade      
+## Use Case 4.5: DeleteTrade      
 Participating Actors: User  
 Goal: User deletes a trade or counter trade   
 Trigger: User clicks edit button on one of their existing trades      
@@ -458,7 +458,7 @@ Related Artifacts:  US04.05.01, US04.06.01
 Notes  
 Open Issues  
 
-## Use Case: BrowseTradeHistory      
+## Use Case 4.6: BrowseTradeHistory      
 Participating Actors: User  
 Goal: User browses past and current trades involving themselves   
 Trigger: User clicks browse trade history button      
@@ -476,9 +476,9 @@ Related Artifacts:  US04.08.01, US04.09.01
 Notes  
 Open Issues  
 
-# Photographs of Items  
+# 5. Photographs of Items  
   
-## Use Case: AttatchPhotoToItem  
+## Use Case 5.1: AttatchPhotoToItem  
 Participating Actors: User  
 Goal: User attaches photo to an item that they own  
 Trigger: User clicks “add photo” button on one of their items  
@@ -502,7 +502,7 @@ Related Artifacts: US06.01.01, US06.02.01
 Notes:  
 Open Issues:  
 
-## Use Case: DeleteItemPhoto  
+## Use Case 5.2: DeleteItemPhoto  
 Participating Actors: User  
 Goal: User deletes photo attached to item  
 Trigger: User presses the delete photo button in photo editing screen  
@@ -523,7 +523,7 @@ Related Artifacts:  US06.03.01
 Notes  
 Open Issues  
 
-##  Use Case: CheckPhotoSize  
+##  Use Case 5.3: CheckPhotoSize  
 Participating Actors: System, User  
 Goal: Make sure each receipt image file is under 65536 bytes in size.  
 Trigger: User submits a photo for an item  
@@ -544,7 +544,7 @@ Related Artifacts: US06.04.01
 Notes:  
 Open Issues:  
 
-##  Use Case: ManuallyDownloadPhotos   
+##  Use Case 5.4: ManuallyDownloadPhotos   
 Participating Actors: User  
 Goal: As a borrower, if photo downloads are disabled, I want the option of manually choosing inventory photos to download.  
 Trigger: User clicks on a photo to download     
@@ -567,8 +567,8 @@ Related Artifacts: US06.05.01
 Notes:    
 Open Issues:    
 
-# Offline Behaviour  
-##  Use Case: AddInventoryItemWhileOffline   
+# 6. Offline Behaviour  
+##  Use Case 6.1: AddInventoryItemWhileOffline   
 Participating Actors: User   
 Goal: Make inventory items while offline, and push changes once online.       
 Trigger: User makes inventory item while offline    
@@ -588,7 +588,7 @@ Related Artifacts: US09.01.01
 Notes:  
 Open Issues:    
 
-##  Use Case: MakeTradeWhileOffline   
+##  Use Case 6.2: MakeTradeWhileOffline   
 Participating Actors: User   
 Goal: Make trades while offline, and push changes once online.       
 Trigger: User makes inventory item while offline    
@@ -607,7 +607,7 @@ Related Artifacts: US09.02.01
 Notes:  
 Open Issues:    
 
-##  Use Case: BrowseFriendsInventoriesWhileOffline  
+##  Use Case 6.3: BrowseFriendsInventoriesWhileOffline  
 Participating Actors: User   
 Goal: Broswe the inventories of friends that I previously looked at.    
    
@@ -626,9 +626,9 @@ Related Artifacts: US09.03.01
 Notes:  
 Open Issues:  
   
-# Configuration  
+# 7. Configuration  
   
-## Use Case: SpecifyImageDownloadSettings    
+## Use Case 7.1: SpecifyImageDownloadSettings    
 Participating Actors: User  
 Goal: Allow the user to specify if they download images or no  
 Trigger: User clicks the download settings button   
@@ -648,7 +648,7 @@ Related Artifacts: US10.01.01
 Notes:  
 Open Issues:   
   
-## Use Case: EditUserProfile   
+## Use Case 7.2: EditUserProfile   
 Participating Actors: User  
 Goal: Allow the user to edit their profile  
 Trigger: User clicks the edit profile   
