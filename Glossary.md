@@ -65,4 +65,4 @@ http://www.ebay.ca (sort of)
 
 # License:
 
-[License (GPL3)](CMPUT301F15T12/License.txt)
+[License (GPL3)](https://github.com/Jacobchar/CMPUT301F15T12/blob/master/LICENSE)
