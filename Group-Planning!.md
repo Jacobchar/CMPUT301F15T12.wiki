@@ -10,7 +10,7 @@ Jake:
 Dominic:   
 Mason:  
 David:   
-Ben:  
+Ben: Thursdays or Fridays after 2pm, Monday 2-3pm
 
 # TA Feedback  
 Here's another interesting link. We could avoid some of the pitfalls other people fell for.   
