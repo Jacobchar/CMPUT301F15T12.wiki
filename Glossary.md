@@ -65,4 +65,4 @@ http://www.ebay.ca (sort of)
 
 # License:
 
-Whatever license we use, info goes here.
+http://www.gnu.org/licenses/quick-guide-gplv3.html
