@@ -65,4 +65,4 @@ http://www.ebay.ca (sort of)
 
 # License:
 
-http://www.gnu.org/licenses/quick-guide-gplv3.html
+CMPUT301F15T12/LICENSE
