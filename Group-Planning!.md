@@ -7,7 +7,7 @@ https://github.com/CMPUT301W14T05/Team5GeoTopics/wiki/Meeting-Notes
 ## Times that work for us => FILL THIS OUT  
 Victoria: Mondays or Fridays anytime after 2pm, Thursdays 2-5pm.  
 Jake:   
-Dominic: Mondays past 3:30, Tuesdays past 2, Wednesdays 1-5 (alternating with ECE 304 lab), Friday past 2 (alternating with ECE 410 labs) 
+Dominic: Mondays past 3:30, Tuesdays past 2, Wednesdays 1-5 (alternating with ECE 304 lab), Friday past 2 (alternating with ECE 410 labs)  
 Mason:  
 David:   
 Ben: Thursdays or Fridays after 2pm, Monday 2-3pm
