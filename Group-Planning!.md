@@ -5,6 +5,15 @@ Here's an example of "meeting notes" from a team a few years ago:
 https://github.com/CMPUT301W14T05/Team5GeoTopics/wiki/Meeting-Notes   
 
 ## Times that work for us => FILL THIS OUT  
+|        |   Monday  | Tuesday | Wednesday | Thursday | Friday |
+|--------|:---------:|:-------:|:---------:|:--------:|:------:|
+|Ben     |   2 - 3   |   -     |     -     | After 2  | After 2|
+|David   | After 12  | After 12:30 (ECE 340 lab)| 1-5 (ECE 302 Lab) | After 12:30 | After 12|
+|Dominic | After 3:30| After 2 | 1-5 (alternating with ECE 304 lab) | - | After 2 |
+|Jake    |     -     |    -    |      -    |     -    |   -    |
+|Mason   |     -     |    -    |      -    |     -    |   -    |
+|Victoria| After 2pm |    -    |      -    |   2-5pm  | After 2pm |
+
 Victoria: Mondays or Fridays anytime after 2pm, Thursdays 2-5pm.  
 Jake:   
 Dominic: Mondays past 3:30, Tuesdays past 2, Wednesdays 1-5 (alternating with ECE 304 lab), Friday past 2 (alternating with ECE 410 labs)  
