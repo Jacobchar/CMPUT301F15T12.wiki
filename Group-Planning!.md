@@ -11,7 +11,7 @@ https://github.com/CMPUT301W14T05/Team5GeoTopics/wiki/Meeting-Notes
 |David   | After 12  | After 12:30 (ECE 340 lab)| 1-5 (ECE 302 Lab) | After 12:30 | After 12|
 |Dominic | After 3:30| After 2 | 1-5 (alternating with ECE 304 lab) | - | After 2 |
 |Jake    |     -     |    -    |      -    |     -    |   -    |
-|Mason   |     After 1     |    After 5    |     2-5 (304 lab)    |     After 2    |   After 5 (alternating with 410 lab)    |
+|Mason   |     After 1     |    After 5    |     2-5 (304 lab)    |     After 2    |   2-5 (alternating with 410 lab)    |
 |Victoria| After 2pm |    -    |      -    |   2-5pm  | After 2pm |
 
 Victoria: Mondays or Fridays anytime after 2pm, Thursdays 2-5pm.  
