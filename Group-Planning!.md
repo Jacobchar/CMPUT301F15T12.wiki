@@ -15,7 +15,7 @@ https://github.com/CMPUT301W14T05/Team5GeoTopics/wiki/Meeting-Notes
 |Victoria| After 2pm |    -    |      -    |   2-5pm  | After 2pm |
 
 Victoria: Mondays or Fridays anytime after 2pm, Thursdays 2-5pm.  
-Jake:   
+Jake: off weeks are the weeks I dont have a lab
 Dominic: Mondays past 3:30, Tuesdays past 2, Wednesdays 1-5 (alternating with ECE 304 lab), Friday past 2 (alternating with ECE 410 labs)  
 Mason:  
 David:   
@@ -34,7 +34,7 @@ We might just have to break this up, in the future, by assigning use cases indiv
 
 # Comments on this? => FILL THIS OUT   
 Victoria:   
-Jake:    
+Jake:    OKAY
 Dominic:   
 Mason:   
 David:  
