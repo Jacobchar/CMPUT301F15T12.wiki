@@ -7,7 +7,7 @@ https://github.com/CMPUT301W14T05/Team5GeoTopics/wiki/Meeting-Notes
 ## Times that work for us => FILL THIS OUT  
 |        |   Monday  | Tuesday | Wednesday | Thursday | Friday |
 |--------|:---------:|:-------:|:---------:|:--------:|:------:|
-|Ben     |   2 - 3   |   -     |     -     | After 2  | After 2|
+|Ben     |   2 - 3   |   -     | 2-5     | After 2  | After 2|
 |David   | After 12  | After 12:30 (ECE 340 lab)| 1-5 (ECE 302 Lab) | After 12:30 | After 12|
 |Dominic | After 3:30| After 2 | 1-5 (alternating with ECE 304 lab) | - | After 2 |
 |Jake    |     -     |    -    |      -    |     -    |   -    |
