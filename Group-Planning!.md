@@ -34,7 +34,7 @@ We might just have to break this up, in the future, by assigning use cases indiv
 
 # Comments on this? => FILL THIS OUT   
 Victoria:   
-Jake:    OKAY
+Jake:
 Dominic:   
 Mason:   
 David:  
