@@ -15,55 +15,38 @@ Next part due in two weeks
 Get a better idea what to do for UML  
 Don't store data in UI  
 Should be working on actual project during this time as well  
-October 21, 2015
 
-Attendance:
+**October 21, 2015**  
+Attendance:  
+All here  
 
-All here
+What have we done:  
+UML, we all worked on it together  
+No coding done so far  
+Plan to create activities this weekend  
 
-What have we done:
+UML Check:  
+Don't need getters and setters, just stuff that does other things.  
+Category == genre  
+Moved away from context menu on each screen.  
+Need to add controllers (separate from activities)  
+Need to show all activities, as well as other extraneous views.  
+Split it up better, i.e. organize models, views and controllers better  
+Could use stubs to describe relationships (moving classes so they flow better is preferred)  
 
-UML, we all worked on it together
+Questions:  
 
-No coding done so far
+How should search work. Should it search only a selected friend or everyone with the item online?  
+A: Both, since once one works the other is easy  
 
-UML Check:
+How does elastic search work:  
+A: Everything stored online, also need to be cached locally for offline use. It's buggy and annoying.  
 
-Don't need getters and setters, just stuff that does other things.
+Should we get everything at once or just grab specific stuff as we need it? (from the server)  
+A: Can either grab everything or have a sync stack to update periodically as needed. Appears as though  queries work.  
 
-Category == genre
-
-Moved away from context menu on each screen.
-
-Seems like all the stuff is there.
-
-Need to add controllers (separate from activities)
-
-Need to show all activities, as well as other extraneous views.
-
-Split it up better, i.e. organize models, views and controllers better
-
-Could use stubs to describe relationships (moving them so they flow better is preferred)
-
-Questions:
-
-How should search work. Should it search only a selected friend or everyone with the item online?
-
-A: Both
-
-How does elastic search work:
-
-A: Everything stored online, also need to be cached locally for offline use. It's buggy and annoying.
-
-Should we get everything at once or just grab specific stuff as we need it? (from the server)
-
-A: Can either grab everything or have a sync stack to update periodically as needed. Appears as though queries work.
-
-What will we work on before next week?
-
-MVCify the UML
-
-Add controllers  
-
+What will we work on before next week?  
+MVCify the UML  
+Add controllers   
 tip: anything you interact with should probably have a controller  
-look at the rubric!!
+look at the rubric!!  
