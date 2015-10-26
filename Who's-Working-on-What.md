@@ -1,8 +1,8 @@
 # Activities Needed:   
 
 ### Ben and Victoria will be creating the initial views, All Basic Activities to be Completed by Friday 30th.  
-- Main Menu **(Victoria)**  
-- Settings **(Victoria)**  
+- ~~Main Menu **(Victoria)**~~ 
+- ~~Settings **(Victoria)**~~ 
 - Friends, Add Friend, Delete Friend **(Victoria)**  
 - Inventory, Add Inventory Item **(Ben)**  
 - Trade Manager: View, Propose Trade, Accept Trade **(Ben)**  
