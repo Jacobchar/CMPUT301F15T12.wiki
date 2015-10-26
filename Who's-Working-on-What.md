@@ -15,7 +15,7 @@
 - Book / Inventory **(Victoria)**    
 - Friends List  
 - Trading  
-- Connection to Server (Dominic)  
+- Connection to Server **(Dominic)**  
    
-- Photo (P5)  (Dominic)  
-- ElastiSearch (P5)  (Dominic)  
+- Photo **(Deferred until P5)**  **(Dominic)**  
+- ElastiSearch **(Deferred until P5)**  **(Dominic)**  
