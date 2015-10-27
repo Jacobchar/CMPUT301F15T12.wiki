@@ -13,7 +13,7 @@
 - GSON Saving / Data Retention **(Jake?)**
 - Profile / User Model **(Ben)**     
 - Book / Inventory **(Victoria)**    
-- Friends List  
+- Friends List  **(Mason)**
 - Trading  
 - Connection to Server **(Dominic)**  
    
