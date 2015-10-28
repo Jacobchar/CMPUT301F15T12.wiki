@@ -14,7 +14,7 @@
 - Profile / User Model **(Ben)**     
 - Book / Inventory **(Victoria)**    
 - Friends List  **(Mason)**
-- Trading  
+- Trading  **(David)**
 - Connection to Server **(Dominic)**  
    
 - Photo **(Deferred until P5)**  **(Dominic)**  
