@@ -16,6 +16,6 @@
 - Friends List  **(Mason)**
 - Trading  **(David)**
 - Connection to Server **(Dominic)**  
+- ElastiSearch **(Dominic)**  
    
 - Photo **(Deferred until P5)**  **(Dominic)**  
-- ElastiSearch **(Deferred until P5)**  **(Dominic)**  
