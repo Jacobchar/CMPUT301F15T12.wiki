@@ -49,4 +49,35 @@ What will we work on before next week?
 MVCify the UML  
 Add controllers   
 tip: anything you interact with should probably have a controller  
-look at the rubric!!  
+**look at the rubric!!** 
+
+**October 28, 2015**  
+
+Attendance:  
+All here
+
+Feedback:  
+Move UML apart for clarity  
+Make a wiki page for UML, storyboard, etc  
+Keep it up to date  
+
+Next Checkpoint:  
+Already started, have all activities  
+Need UI tests  
+Network Connectivity is planned  
+Everyone is doing their own tests  
+Main buttons are laid out in xml files  
+Individual model assignments are next  
+
+Questions:  
+How will trades be stored?  
+- All trade objects stored on server, be able to retrieve them by ID later  
+- Current/Not Current Bool  
+
+How many things need to be handled?  
+- Can't think of a way to easily test an absurd amount, so hand test load is enough
+
+Remarks:  
+Make sure to update old UML, tests, storyboard as things change  
+Best test to ensure it works is run it on an actual phone  
+Bring questions for next week  
