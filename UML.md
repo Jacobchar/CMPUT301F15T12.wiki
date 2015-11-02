@@ -1,1 +1,0 @@
-[UML Diagram](https://github.com/Jacobchar/CMPUT301F15T12/blob/master/UML.png)
