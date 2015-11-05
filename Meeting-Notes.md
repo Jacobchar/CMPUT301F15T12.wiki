@@ -81,3 +81,10 @@ Remarks:
 Make sure to update old UML, tests, storyboard as things change  
 Best test to ensure it works is run it on an actual phone  
 Bring questions for next week  
+
+** November 4, 2015 **  
+
+Attendance:  
+All here  
+
+
