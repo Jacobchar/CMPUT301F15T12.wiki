@@ -87,4 +87,27 @@ Bring questions for next week
 Attendance:  
 All here  
 
+Previous Feedback:  
+added a link to UML in wiki  
+
+Working on assignment:  
+Learned stuff by starting for example elastic search  
+Just doing some network stuff to have it done ahead of time  
+ - don't spent too much time if it's a roadblock  
+
+Do we have to write tests for activities?  
+yes, for use cases we plan on having done  
+
+Done all tests for stuff we want done for this checkpoint  
+
+Been writing model type classes  
+Have most activities set up too, buttons don't do anything yet  
+All using the same SDK, would be good if it ran on the lab machines  
+ - Wont be a strict requirement for it to run on labs  
+If it won't run, we can be made to create a video demonstrating it running  
+Don't have to redo the storyboard/UI for actual conditions  
+UML still needs to be updated  
+Code needs to be documented  
+Can auto generate Javadoc  
+Can put license on all files through github  
 
