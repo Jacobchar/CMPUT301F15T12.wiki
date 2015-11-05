@@ -1,30 +1,37 @@
 # 1. Basic User Structures: Individual Profiles and Inventories
-## Completion Date: October 28th , completed for Part 4
-US01.01.01  
-As an owner, I want to remove, edit, or add an item to my inventory that I want to share. It will have a name, quantity, quality, category, if I want to share it with others, and comments.  
-  
-US01.02.01  
+## Completed for Part 4
+   
+~~US01.02.01~~  
 As an owner, I want to view my inventory and its details.  
   
-US01.03.01  
+~~US01.03.01~~  
 As an owner, I want to view each of my inventory items.  
   
-US01.03.01  
+~~US01.03.01~~  
 As an owner, not every item in my inventory will be shared or listed. Items that are not to publicly shared will not be. As an owner, I might use them for trades.   
   
-US01.04.01  
-As an owner, I want to edit and modify inventory items.  
-  
-US01.05.01  
+~~US01.05.01~~  
 As an owner, I want to delete inventory items.  
   
-US01.06.01  
+~~US01.06.01~~  
 As an owner, I want the category for an item to be one of 10 relevant categories for <THINGS>.   
   
-US01.07.01  
-As an owner, I want the entry of an item to have minimal required navigation in the user interface. It must be easy to describe an item.  
+~~US01.07.01~~  
+As an owner, I want the entry of an item to have minimal required navigation in the user interface. It must be easy to describe an item. 
+     
+## Deferred to Part 5
+
+US01.01.01  
+As an owner, I want to remove, edit, or add an item to my inventory that I want to share. ~~It will have a name, quantity, quality, category, if I want to share it with others, and comments.~~  
+    
+US01.04.01  
+As an owner, I want to edit and modify inventory items.  
+
+     
 # 2. Friends: Linking User Profiles  
-## Completion Date: November 2nd , completed for Part 4
+## Completed for Part 4   
+## Deferred to Part 5   
+
 US02.01.01  
 As an owner, I want to track people I know. Adding a textual username should be enough.  
   
@@ -41,7 +48,9 @@ US02.05.01
 As an owner or borrower, I will be able to view the profile of anyone I know of including friends.  
 
 # 3.1 Trading: Trading Between Friends
-## Completion Date: November 6th , completed for Part 4
+## Completed for Part 4   
+## Deferred to Part 5   
+
 US04.01.01  
 As an borrower, I want to offer a trade with a friend. A trade will consist of an item from the owner's inventory and 0 or more items from the borrower's inventory.  
 
@@ -52,7 +61,9 @@ US04.03.01
 As an owner, I can accept or decline a trade.  
 
 # 3.2 Trading: Offline Functionality
-## Completion Date: November 6th , completed for Part 4
+## Completed for Part 4   
+## Deferred to Part 5   
+
 US09.01.01  
 As an owner, I want to make inventory items while offline, and push changes once I get connectivity.  
 
@@ -64,7 +75,9 @@ As a borrower, I should be able to browse the inventories of friends that I prev
   
 
 # 3.3 Trading: More Trading Functionality
-## Completion Date: November 13th , completed for Part 5
+## Completed for Part 4   
+## Deferred to Part 5   
+
 US04.04.01  
 As an owner, upon declining a trade I can offer a counter trade initialized with the items of the declined trade.  
   
@@ -85,7 +98,9 @@ As an owner or borrower, I can browse all past and current trades involving me a
 
 
 # 4. Browsing: Using Elasticsearch
-## Completion Date: November 16th , completed for Part 5
+## Completed for Part 4   
+## Deferred to Part 5    
+
 US03.01.01  
 As an borrower, I want to search the inventories of my friends.  
   
@@ -99,7 +114,9 @@ US03.02.01
 As an owner, any of my publicly shared items will be browse able / searchable by my friends.  
   
 # 5. Photographs: Photo Integration
-## Completion Date: November 20th , completed for Part 5
+## Completed for Part 4   
+## Deferred to Part 5   
+
 US06.01.01  
 As an owner, I want to optionally attach photographs of items to the item. Photos are optional for items.  
   
@@ -116,7 +133,8 @@ US06.05.01
 As a borrower, if photo downloads are disabled, I want the option of manually choosing inventory photos to download.  
   
 # 6. Configuration: Giving the User More Control
-## Completion Date: November 30th , completed for Part 5
+## Completed for Part 4   
+## Deferred to Part 5   
 US10.01.01  
 As a user, I should be able to specify if I download images or not.  
   
