@@ -53,6 +53,7 @@ As an owner or borrower, I will be able to view the profile of anyone I know of 
 ## Completed for Part 4   
 ## Deferred to Part 5   
 
+### Complete Week of Nov 10-15  
 US04.01.01  
 As an borrower, I want to offer a trade with a friend. A trade will consist of an item from the owner's inventory and 0 or more items from the borrower's inventory.  
 
@@ -65,7 +66,7 @@ As an owner, I can accept or decline a trade.
 # 3.2 Trading: Offline Functionality
 ## Completed for Part 4   
 ## Deferred to Part 5   
-
+### Complete Nov 23 to 29 (Should mostly already work from previous implementations)
 US09.01.01  
 As an owner, I want to make inventory items while offline, and push changes once I get connectivity.  
 
@@ -79,7 +80,7 @@ As a borrower, I should be able to browse the inventories of friends that I prev
 # 3.3 Trading: More Trading Functionality
 ## Completed for Part 4   
 ## Deferred to Part 5   
-
+###Complete week of Nov 16 to 22  
 US04.04.01  
 As an owner, upon declining a trade I can offer a counter trade initialized with the items of the declined trade.  
   
@@ -88,7 +89,8 @@ As a borrower or owner, when composing a trade or counter-trade I can edit the t
   
 US04.06.01  
 As a borrower, when composing a trade or counter-trade I can delete the trade  
-  
+
+###Complete week of Nov 23 to 29  
 US04.07.01  
 As an owner, if I accept a trade both parties will be emailed all trade and item information relevant to the trade, as well owner comments for how to continue on with the trade.  
   
