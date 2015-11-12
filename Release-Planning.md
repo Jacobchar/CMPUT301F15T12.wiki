@@ -142,5 +142,6 @@ As a borrower, if photo downloads are disabled, I want the option of manually ch
 US10.01.01  
 As a user, I should be able to specify if I download images or not.  
   
+###Complete week of Nov 15-22
 US10.02.01  
 As a user, I should be to edit my profile.  
