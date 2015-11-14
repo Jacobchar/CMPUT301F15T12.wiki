@@ -472,7 +472,43 @@ Qualities:
 Constraints  
 Includes  
 Extras  
-Related Artifacts:  US04.08.01, US04.09.01  
+Related Artifacts:  US04.08.01, US04.09.01, US04.12.01  
+Notes  
+Open Issues  
+
+## Use Case 4.7: BorrowingItemIsTrade    
+Participating Actors: User  
+Goal: When a user lends an item, it appears as an in progress trade 
+Trigger: User lends an item to a friend      
+Pre-Condition: User has logged in, friend is logged in  
+Post-Condition:
+Flow:  
+1. Friend asks to borrow the item      
+2. User agrees to lending the item  
+Exceptions:    
+Qualities: 
+Constraints: User must have the item in his inventory  
+Includes  
+Extras  
+Related Artifacts:  US04.11.01  
+Notes  
+Open Issues  
+
+## Use Case 4.8: CompleteBorrowedTrades      
+Participating Actors: User  
+Goal: User completes a trade when a borrowed item has been returned   
+Trigger: User clicks complete trade button      
+Pre-Condition: User has logged in  
+Post-Condition:  
+Flow:  
+1. User clicks complete trade button      
+2. System completes the trade, returning the item to the original user  
+Exceptions:    
+Qualities: 
+Constraints  
+Includes  
+Extras  
+Related Artifacts:  US04.10.01  
 Notes  
 Open Issues  
 
