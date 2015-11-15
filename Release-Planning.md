@@ -167,9 +167,13 @@ As an owner, I should be able to clone another user's item, if I own it or a cop
 ## Deferred to Part 7   
 US11.01.01   
 As an owner, I want to have a default geolocation (Lat/Long) that will be assigned to my items.   
+      
 US11.02.01   
 As a user, I should be able to search for items near my current location (GPS or Lat/long). E.g. hammers within 2 km.   
+    
 US11.03.01   
-As an owner, I should be able use the GPS to determine my geolocation.   
+As an owner, I should be able use the GPS to determine my geolocation.     
+    
 US11.04.01   
 As an owner, I should be able to specifically edit the geolocation of each individual item -- items could be located in different locations.   
+   
