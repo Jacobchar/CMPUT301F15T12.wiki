@@ -144,3 +144,32 @@ As a user, I should be able to specify if I download images or not.
 ###Complete week of Nov 15-22 
 US10.02.01  
 As a user, I should be to edit my profile.  
+
+#9. New Functionality - Trading (David)  
+## Deferred to Part 5   
+###Complete week of Nov 22-29    
+US04.10.01    
+As an owner, I can set a trade to complete when the borrower returns the item and the item is now available again.   
+US04.11.01    
+As an owner or borrower, a trade is considered current and in-progress when the item is borrowed.    
+US04.12.01     
+As an owner or borrower, I should be able to browse in-progress trades, and complete trades.    
+
+#8. New Functionality - Option Two (Mason)
+## Deferred to Part 5 
+US12.01.01    
+As a user, I should be able to see friends and users who are top-traders. Top traders are users with successful (current, in-progress, and complete) trades. The more successful traders, the more top the trader.    
+    
+US13.01.01    
+As an owner, I should be able to clone another user's item, if I own it or a copy. E.g. I have the same XBOX game as my friend and I don't want to type it in again.   
+
+#9. New Functionality - Option One (No One)
+## Deferred to Part 7   
+US11.01.01   
+As an owner, I want to have a default geolocation (Lat/Long) that will be assigned to my items.   
+US11.02.01   
+As a user, I should be able to search for items near my current location (GPS or Lat/long). E.g. hammers within 2 km.   
+US11.03.01   
+As an owner, I should be able use the GPS to determine my geolocation.   
+US11.04.01   
+As an owner, I should be able to specifically edit the geolocation of each individual item -- items could be located in different locations.   
