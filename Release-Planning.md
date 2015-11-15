@@ -19,7 +19,7 @@ As an owner, I want the entry of an item to have minimal required navigation in 
 ## Deferred to Part 5
 
 ###To be completed during week of Nov 8 - 14
-~~US01.05.01~~
+~~US01.05.01~~    
 As an owner, I want to delete inventory items.  
     
 ###To be completed during week of Nov 15 - 21
