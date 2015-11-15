@@ -29,7 +29,7 @@ As an owner, I want to edit and modify inventory items.
 US01.01.01     
 As an owner, I want to remove, edit, or add an item to my inventory that I want to share. It will have a name, quantity, quality, category, if I want to share it with others, and comments.   
      
-# 2. Friends: Linking User Profiles  
+# 2. Friends: Linking User Profiles (Ben)    
 ## Completed for Part 4   
 ## Deferred to Part 5   
 
@@ -48,11 +48,11 @@ As an owner or borrower, I will have a profile where by my contact information a
 US02.05.01  
 As an owner or borrower, I will be able to view the profile of anyone I know of including friends.  
 
-# 3.1 Trading: Trading Between Friends
+# 3.1 Trading: Trading Between Friends (Mason)   
 ## Completed for Part 4   
 ## Deferred to Part 5   
 
-### Complete Week of Nov 10-15  
+### Complete Week of Nov 15-21  
 US04.01.01  
 As an borrower, I want to offer a trade with a friend. A trade will consist of an item from the owner's inventory and 0 or more items from the borrower's inventory.  
 
@@ -62,7 +62,7 @@ As an owner, when a borrower offers a trade I will be notified of the trade.
 US04.03.01  
 As an owner, I can accept or decline a trade.  
 
-# 3.2 Trading: Offline Functionality
+# 3.2 Trading: Offline Functionality (Jake & Dominic)
 ## Completed for Part 4   
 ## Deferred to Part 5   
 ### Complete Nov 23 to 29 (Should mostly already work from previous implementations)
@@ -76,7 +76,7 @@ US09.03.01
 As a borrower, I should be able to browse the inventories of friends that I previously looked at. Cache the inventories of the friends.  
   
 
-# 3.3 Trading: More Trading Functionality
+# 3.3 Trading: More Trading Functionality (David)
 ## Completed for Part 4   
 ## Deferred to Part 5   
 ###Complete week of Nov 16 to 22  
@@ -100,10 +100,10 @@ US04.09.01
 As an owner or borrower, I can browse all past and current trades involving me as either borrower or owner. I should look at my trades and trades offered to me.
 
 
-# 4. Browsing: Using Elasticsearch
+# 4. Browsing: Using Elasticsearch (BackEnd: Dominic & Jake) (FrontEnd: Mason & David)
 ## Completed for Part 4   
 ## Deferred to Part 5    
-
+###Complete week of Nov 16 to 21  
 US03.01.01  
 As an borrower, I want to search the inventories of my friends.  
   
@@ -116,10 +116,10 @@ As an borrower, I want to search/browse the inventories of my friends by textual
 US03.02.01  
 As an owner, any of my publicly shared items will be browse able / searchable by my friends.  
   
-# 5. Photographs: Photo Integration
+# 5. Photographs: Photo Integration (Victoria)
 ## Completed for Part 4   
-## Deferred to Part 5   
-
+## Deferred to Part 5  
+###Complete week of Nov 16 to 21   
 US06.01.01  
 As an owner, I want to optionally attach photographs of items to the item. Photos are optional for items.  
   
@@ -135,12 +135,12 @@ As a sysadmin, I want each receipt image file to be under 65536 bytes in size.
 US06.05.01  
 As a borrower, if photo downloads are disabled, I want the option of manually choosing inventory photos to download.  
   
-# 6. Configuration: Giving the User More Control
+# 6. Configuration: Giving the User More Control (Ben)
 ## Completed for Part 4   
 ## Deferred to Part 5   
 US10.01.01  
 As a user, I should be able to specify if I download images or not.  
   
-###Complete week of Nov 15-22
+###Complete week of Nov 15-22 
 US10.02.01  
 As a user, I should be to edit my profile.  
