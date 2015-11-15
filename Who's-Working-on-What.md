@@ -10,7 +10,7 @@
 
 # Model Needed:
 ### Everyone should pick one.  
-- GSON Saving / Data Retention **(Jake?)**
+- GSON Saving / Data Retention **(Jake)**
 - Profile / User Model **(Ben)**     
 - Book / Inventory **(Victoria)**    
 - Friends List  **(Mason)**
