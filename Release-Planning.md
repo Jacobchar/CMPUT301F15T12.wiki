@@ -44,7 +44,7 @@ As an owner, I want to add friends
 US02.03.01  
 As an owner, I want to remove friends  
 
-###Complete by week of Nov 16-21
+###Complete by week Nov 23-29
 US02.05.01  
 As an owner or borrower, I will be able to view the profile of anyone I know of including friends.  
 
@@ -143,7 +143,7 @@ US10.01.01
 As a user, I should be able to specify if I download images or not.  
   
 ###Complete week of Nov 15
-~~US10.02.01~~ 
+~~US10.02.01~~  
 As a user, I should be to edit my profile.  
 
 #9. New Functionality - Trading (David)  
