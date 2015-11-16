@@ -30,9 +30,11 @@ As an owner, I want to edit and modify inventory items.
 As an owner, I want to remove, edit, or add an item to my inventory that I want to share. It will have a name, quantity, quality, category, if I want to share it with others, and comments.   
      
 # 2. Friends: Linking User Profiles (Ben)    
-## Completed for Part 4   
+## Completed for Part 4  
+~~US02.04.01~~  
+As an owner or borrower, I will have a profile where by my contact information and city are recorded.  
 ## Deferred to Part 5   
-
+###Complete by week Nov 16-21
 US02.01.01  
 As an owner, I want to track people I know. Adding a textual username should be enough.  
   
@@ -41,10 +43,8 @@ As an owner, I want to add friends
   
 US02.03.01  
 As an owner, I want to remove friends  
-  
-US02.04.01  
-As an owner or borrower, I will have a profile where by my contact information and city are recorded.  
-  
+
+###Complete by week of Nov 16-21
 US02.05.01  
 As an owner or borrower, I will be able to view the profile of anyone I know of including friends.  
 
@@ -138,11 +138,12 @@ As a borrower, if photo downloads are disabled, I want the option of manually ch
 # 6. Configuration: Giving the User More Control (Ben)
 ## Completed for Part 4   
 ## Deferred to Part 5   
+###Complete by week Nov 16-23
 US10.01.01  
 As a user, I should be able to specify if I download images or not.  
   
-###Complete week of Nov 15-22 
-US10.02.01  
+###Complete week of Nov 15
+~~US10.02.01~~ 
 As a user, I should be to edit my profile.  
 
 #9. New Functionality - Trading (David)  
