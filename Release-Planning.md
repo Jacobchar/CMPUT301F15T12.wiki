@@ -23,10 +23,10 @@ As an owner, I want the entry of an item to have minimal required navigation in 
 As an owner, I want to delete inventory items.  
     
 ###To be completed during week of Nov 15 - 21
-US01.04.01  
+~~US01.04.01~~  
 As an owner, I want to edit and modify inventory items.   
       
-US01.01.01     
+~~US01.01.01~~     
 As an owner, I want to remove, edit, or add an item to my inventory that I want to share. It will have a name, quantity, quality, category, if I want to share it with others, and comments.   
      
 # 2. Friends: Linking User Profiles (Ben)    
