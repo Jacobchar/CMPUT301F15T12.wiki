@@ -111,3 +111,52 @@ Code needs to be documented
 Can auto generate Javadoc  
 Can put license on all files through github  
 
+**November 18, 2015**  
+Attendance:  
+All here  
+
+Comments:  
+Documentation is good  
+Code is a bit behind  
+Code is good though 
+No really weird bugs, mostly just didn't run  
+Ran fine, didn't have to change things  
+UI is okay  (could change a few colours) Ben will do it later.  
+Using just the button for settings (not the menu at the top)  
+Documentation is missing a few introductory comments at the start of files to see what they do  
+Javadoc is generated in android studio  
+Don't worry about documenting test cases  
+Some tests are broken, Ben knows and is fixing his  (got full marks regardless)  
+UML is okay, all files are covered, methods are covered  
+Having a thread problem with saving, it doesn't actually save to the server yet  
+
+
+Release Planning:  
+It's for your own good  
+Need to plan for the new stuff  
+Chose option 2  (top traders and cloning)  
+More potential for things to go wrong in geolocation  
+Also the ones you are required to do  
+Not entirely sure what he means by "borrow"  
+Might be a good idea to ask on the forum to clarify the "borrow" term
+
+What are we working on now?:  
+Dominic: Offline storage, online storage is done already    
+Victoria/Jake: Photos  
+   Have stuff for taking a photo?
+   Can start the android camera, and take the photo received 
+Ben: Writing new requirements, making a "new user" prompt on a new person logging in  
+Mason:  Async task
+David: Edit trade
+
+Questions:
+After the demo do we have a week to correct?  
+Yes
+
+Due date is the 30th, demo is the Wednesday after 
+
+What is manager's favourite?  
+Think its Ians pick about the favourite group, can spy on them if you want on github  
+ 
+**Keep the documentation updated!**  
+
