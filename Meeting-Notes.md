@@ -146,7 +146,7 @@ Victoria/Jake: Photos
    Have stuff for taking a photo?
    Can start the android camera, and take the photo received 
 Ben: Writing new requirements, making a "new user" prompt on a new person logging in  
-Mason:  Async task
+Mason:  Async task  
 David: Edit trade
 
 Questions:
