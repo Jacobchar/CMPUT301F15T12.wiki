@@ -705,3 +705,117 @@ Extras:
 Related Artifacts: US10.02.01  
 Notes:  
 Open Issues:  
+
+# 8. Geolocation
+
+## Use Case 8.1: FindNearbyItems  
+Participating Actors: User  
+Goal: Use Geolocation to find items nearby  
+Trigger: Press the “Search” button on their Friends Inventory Page  
+Pre-Condition: User has GPS turned on, User is looking at a Friend’s inventory  
+Post-Condition: On Success, items meeting the search terms within the distance are displayed 
+Flow:  
+1. System prompts the user to enter their query  
+2. User enters a query to search by and a distance to search within  
+3. System checks their database for items that fit the query   
+4. System returns those items that fit within   
+Exceptions  
+1. If System is not connected to web   
+1.1. System notifies user it is not connected to web    
+1.2. System loads inventory from local cache    
+1.3. System continues to step 2    
+2. User does not enter a query
+2.1. System notifies user they did not enter any query  
+2.2. System returns user to their Friends Inventory  
+3. System is unable to find any items that fit the query  
+3.1. System notifies User that there were no items in the Friends Inventory that fit the query  
+4. System is unable to find any items that were within the given distance from the User based on the User’s Geolocation    
+4.1. System notifies User that there were no items in the Friends Inventory that were within the distance  
+Qualities: System updates local cache with information from web if connection is available  
+Constraints  
+Includes  
+Extras  
+Related Artifacts: US 11.01.01, 11.02.01 , 11.03.01 
+Notes  
+Open Issues  
+
+## Use Case 8.2: SetItemGeolocation  
+Participating Actors: User  
+Goal: User can edit the Geolocation of a particular item  
+Trigger: Press the “Change Location” button when looking at an item in their inventory  
+Pre-Condition: User is looking at an Item in their Inventory  
+Post-Condition: On Success, the item’s geolocation will be changed   
+Flow:  
+1.	System displays a map to the User and prompts them to pick a location  
+2.	User picks a location on the map  
+3.	System changes the item’s Geolocation to be the selected location  
+Exceptions  
+1.	System cannot display a map  
+1.1.	 System notifies the User that it could not display the map  
+1.2.	 System returns the User to the Item  
+Qualities: System updates local cache with information from web if connection is available   
+Constraints  
+Includes  
+Extras  
+Related Artifacts: US 11.01.01, 11.04.01 
+Notes  
+  
+# 9. Top Trading  
+## Use Case 9.1: SeeTopTradingFriends  
+Participating Actors: User  
+Goal: User can see the top ten friends based on number of successful trades  
+Trigger: User Presses the Top Traders button on the Main Menu  
+Pre-Condition: User is logged in, User has friends  
+Post-Condition: On Success, the list of ten  friends ordered by the number of successful trades  
+Flow:   
+1.	System prompts the user to choose to look at the top traders in their friends or all users  
+2.	User chooses Friends  
+3.	System displays a list of the ten friends with the most successful trades ordered by the number of successful trades   
+Exceptions  
+Qualities: System updates local cache with information from web if connection is available  
+Constraints  
+Includes  
+Extras  
+Related Artifacts: US 12.01.01 
+Notes  
+  
+## Use Case 9.2: SeeTopTradingUsers  
+Participating Actors: User  
+Goal: User can see the top ten Users based on number of successful trades  
+Trigger: User Presses the Top Traders button on the Main Menu  
+Pre-Condition: User is logged in  
+Post-Condition: On Success, the list of ten  friends ordered by the number of successful trades  
+Flow:  
+1.	System prompts the user to choose to look at the top traders in their friends or all users  
+2.	User chooses All Users  
+3.	System displays a list of the ten users with the most successful trades ordered by the number of successful trades  
+Exceptions  
+Qualities: System updates local cache with information from web if connection is available  
+Constraints  
+Includes  
+Extras  
+Related Artifacts: US 12.01.01 
+Notes  
+  
+# 10. Item Cloning   
+## Use Case 10.1: CloneItemToInventory  
+Participating Actors: User  
+Goal: User has a clone of another item put in their inventory  
+Trigger: User Long Presses on an Item in another User’s Inventory  
+Pre-Condition: User is logged in, User is looking at another User’s inventory  
+Post-Condition: On Success, the item the User clicked on is cloned into their inventory  
+Flow:  
+1.	System asks User if they want to add the pressed item into their inventory  
+2.	User presses Yes  
+3.	System adds a copy of the object to the User’s inventory    
+4.	System notifies User that the item was cloned  
+5.	System returns user to the Inventory  
+Exceptions  
+2.	User Presses No  
+2.1.	System dismisses prompt, returns user to the Inventory    
+Qualities: System updates local cache with information from web if connection is available  
+Constraints  
+Includes  
+Extras  
+Related Artifacts: US 12.01.01 
+Notes  
