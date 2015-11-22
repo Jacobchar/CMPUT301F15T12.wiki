@@ -86,7 +86,7 @@ As an owner, upon declining a trade I can offer a counter trade initialized with
 US04.05.01  
 As a borrower or owner, when composing a trade or counter-trade I can edit the trade.  
   
-US04.06.01  
+~~US04.06.01~~  
 As a borrower, when composing a trade or counter-trade I can delete the trade  
 
 ###Complete week of Nov 23 to 29  
@@ -151,9 +151,9 @@ As a user, I should be to edit my profile.
 ###Complete week of Nov 22-29    
 US04.10.01    
 As an owner, I can set a trade to complete when the borrower returns the item and the item is now available again.   
-US04.11.01    
+~~US04.11.01~~    
 As an owner or borrower, a trade is considered current and in-progress when the item is borrowed.    
-US04.12.01     
+~~US04.12.01~~     
 As an owner or borrower, I should be able to browse in-progress trades, and complete trades.    
 
 #8. New Functionality - Option Two (Mason)
