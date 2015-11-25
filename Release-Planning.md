@@ -148,7 +148,7 @@ As a user, I should be to edit my profile.
 #9. New Functionality - Trading (David)  
 ## Deferred to Part 5   
 ###Complete week of Nov 22-29    
-US04.10.01    
+~~US04.10.01~~    
 As an owner, I can set a trade to complete when the borrower returns the item and the item is now available again.   
 ~~US04.11.01~~    
 As an owner or borrower, a trade is considered current and in-progress when the item is borrowed.    
