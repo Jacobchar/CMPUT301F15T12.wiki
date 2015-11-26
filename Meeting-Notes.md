@@ -160,3 +160,23 @@ Think its Ians pick about the favourite group, can spy on them if you want on gi
  
 **Keep the documentation updated!**  
 
+**November 18, 2015**  
+Attendance:  
+All here 
+
+Comments:  
+Dominic hasn't done much due to projects for other classes  
+Bens stuff is mostly done  editing users works  
+Trades are mostly done  needs to add trades still  
+Friends is going well 
+Elastic Search works, just need to write to files offline
+Inventory is basically done
+Ben is starting top traders  
+Jake is doing photos with victoria  
+ Note: Use the default android camera, not a new one  
+
+**It is due on Monday!**
+Try not to add features after monday
+The bonus video needs to be on there before the demo  
+No UML sequence diagram!  
+
