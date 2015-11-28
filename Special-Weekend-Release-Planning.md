@@ -64,8 +64,8 @@ As an borrower, I want to offer a trade with a friend. A trade will consist of a
 As an owner, when a borrower offers a trade I will be notified of the trade.    
     
 # Ben:
-### ~~User:
-Boolean Download Photos Option in Settings~~
+### ~~User:~~
+~~Boolean Download Photos Option in Settings~~
     
 ### ~~Top Traders:~~   
     
