@@ -64,17 +64,16 @@ As an borrower, I want to offer a trade with a friend. A trade will consist of a
 As an owner, when a borrower offers a trade I will be notified of the trade.    
     
 # Ben:
-~~### User:
+### ~~User:
 Boolean Download Photos Option in Settings~~
     
-### Top Traders:   
-Create Top Traders Functionality    
+### ~~Top Traders:~~   
     
-### Format the App's Style
+### ~~Format the App's Style~~
     
 # Victoria:   
 ### Books:
-Save books to server properly    
+~~Save books to server properly~~    
 Implement Book Elastisearch 
     
 ### Use Cases:
