@@ -1,7 +1,7 @@
 # Final Release Planning for Nov. 27th-30th
 # Mason:
 ### Friends List:
-Get Friends Saving to Server Properly    
+~~Get Friends Saving to Server Properly~~    
 Implement Elastisearch    
 Pull up Friends Profile onClick    
     
@@ -36,18 +36,18 @@ As an owner, I want to optionally attach photographs of items to the item. Photo
 US06.02.01    
 As an owner, I want to view any attached photograph for an item.   
     
-US06.03.01    
+~~US06.03.01~~   
 As an owner, I want to delete any attached photograph receipt on an item, so that unclear images can be re-taken.   
    
-US06.04.01    
+~~US06.04.01~~    
 As a sysadmin, I want each receipt image file to be under 65536 bytes in size.   
     
-US06.05.01   
+~~US06.05.01~~   
 As a borrower, if photo downloads are disabled, I want the option of manually choosing inventory photos to download.   
    
 # David:
 ### Trades:
-Edit Trade Functionality    
+~~Edit Trade Functionality~~    
 Create New Trade Functionality    
 
 ### Use Cases:
