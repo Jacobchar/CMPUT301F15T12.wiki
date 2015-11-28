@@ -51,7 +51,7 @@ Edit Trade Functionality
 Create New Trade Functionality    
 
 ### Use Cases:
-US04.05.01    
+~~US04.05.01~~    
 As a borrower or owner, when composing a trade or counter-trade I can edit the trade.    
     
 US04.07.01    
