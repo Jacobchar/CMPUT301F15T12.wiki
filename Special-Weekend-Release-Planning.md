@@ -60,7 +60,7 @@ As an owner, if I accept a trade both parties will be emailed all trade and item
 US04.01.01   
 As an borrower, I want to offer a trade with a friend. A trade will consist of an item from the owner's inventory and 0 or more items from the borrower's inventory.   
    
-US04.02.01   
+~~US04.02.01~~   
 As an owner, when a borrower offers a trade I will be notified of the trade.    
     
 # Ben:
