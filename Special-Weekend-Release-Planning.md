@@ -2,8 +2,8 @@
 # Mason:
 ### Friends List:
 ~~Get Friends Saving to Server Properly~~    
-Implement Elastisearch    
-Pull up Friends Profile onClick    
+Implement Elastisearch
+~~Pull up Friends Profile onClick~~
     
 ### Use Cases:
 US02.05.01     
