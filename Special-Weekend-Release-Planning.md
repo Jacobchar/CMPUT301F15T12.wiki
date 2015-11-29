@@ -48,7 +48,7 @@ As a borrower, if photo downloads are disabled, I want the option of manually ch
 # David:
 ### Trades:
 ~~Edit Trade Functionality~~    
-Create New Trade Functionality    
+~~Create New Trade Functionality~~     
 
 ### Use Cases:
 ~~US04.05.01~~    
@@ -57,7 +57,7 @@ As a borrower or owner, when composing a trade or counter-trade I can edit the t
 US04.07.01    
 As an owner, if I accept a trade both parties will be emailed all trade and item information relevant to the trade, as well owner comments for how to continue on with the trade.  
     
-US04.01.01   
+~~US04.01.01~~   
 As an borrower, I want to offer a trade with a friend. A trade will consist of an item from the owner's inventory and 0 or more items from the borrower's inventory.   
    
 ~~US04.02.01~~   
