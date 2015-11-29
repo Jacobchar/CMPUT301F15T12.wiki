@@ -11,12 +11,12 @@ As an owner or borrower, I will be able to view the profile of anyone I know of 
     
 # Dominic:
 ### Offline Functionality:
-Implement Trade/Book Offline Save then Push Functionality   
-Cache Data Locally   
+~~Implement Trade/Book Offline Save then Push Functionality~~   
+~~Cache Data Locally~~   
 Storing Photos Offline    
 
 ### Use Cases:
-US09.01.01   
+~~US09.01.01~~   
 As an owner, I want to make inventory items while offline, and push changes once I get connectivity.    
     
 US09.02.01    
