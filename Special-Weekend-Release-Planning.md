@@ -2,7 +2,7 @@
 # Mason:
 ### Friends List:
 ~~Get Friends Saving to Server Properly~~    
-Implement Elastisearch
+Implement Elastisearch   
 ~~Pull up Friends Profile onClick~~
     
 ### Use Cases:
@@ -74,33 +74,33 @@ As an owner, when a borrower offers a trade I will be notified of the trade.
 # Victoria:   
 ### Books:
 ~~Save books to server properly~~    
-Implement Book Elastisearch 
+~~Implement Book Elastisearch~~ 
     
 ### Use Cases:
-US01.03.01   
+~~US01.03.01~~   
 As an owner, not every item in my inventory will be shared or listed. Items that are not to publicly shared will not be. As an owner, I might use them for trades.   
    
-US01.06.01    
+~~US01.06.01~~    
 As an owner, I want the category for an item to be one of 10 relevant categories for.   
     
 # All: New Functionality
 US12.01.01    
 As a user, I should be able to see friends and users who are top-traders. Top traders are users with successful (current, in-progress, and complete) trades. The more successful traders, the more top the trader.    
     
-US13.01.01    
+~~US13.01.01~~    
 As an owner, I should be able to clone another user's item, if I own it or a copy. E.g. I have the same XBOX game as my friend and I don't want to type it in again.   
     
 # Misc Elastisearch Use Cases:    
-US03.01.01    
+~~US03.01.01~~    
 As an borrower, I want to search the inventories of my friends.   
    
-US03.01.02   
+~~US03.01.02~~     
 As an borrower, I want to search/browse the inventories of my friends by category.   
    
-US03.01.03   
+~~US03.01.03~~   
 As an borrower, I want to search/browse the inventories of my friends by textual query.   
     
-US03.02.01   
+~~US03.02.01~~   
 As an owner, any of my publicly shared items will be browse able / searchable by my friends.   
  
 
