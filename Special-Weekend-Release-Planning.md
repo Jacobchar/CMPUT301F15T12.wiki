@@ -1,4 +1,4 @@
-# Final Release Planning for Nov. 27th-30th
+# Final Release Planning: To Be Completed By November 30th, 2015
 # Mason:
 ### Friends List:
 ~~Get Friends Saving to Server Properly~~    
@@ -6,7 +6,7 @@ Implement Elastisearch
 ~~Pull up Friends Profile onClick~~
     
 ### Use Cases:
-US02.05.01     
+~~US02.05.01~~     
 As an owner or borrower, I will be able to view the profile of anyone I know of including friends.      
     
 # Dominic:
@@ -19,10 +19,10 @@ Storing Photos Offline
 ~~US09.01.01~~   
 As an owner, I want to make inventory items while offline, and push changes once I get connectivity.    
     
-US09.02.01    
+~~US09.02.01~~    
 As a borrower, I want to make trades while offline, and push changes online once I get connectivity.    
     
-US09.03.01    
+~~US09.03.01~~    
 As a borrower, I should be able to browse the inventories of friends that I previously looked at. Cache the inventories of the friends.      
      
 # Jake:
@@ -84,7 +84,7 @@ As an owner, not every item in my inventory will be shared or listed. Items that
 As an owner, I want the category for an item to be one of 10 relevant categories for.   
     
 # All: New Functionality
-US12.01.01    
+~~US12.01.01~~    
 As a user, I should be able to see friends and users who are top-traders. Top traders are users with successful (current, in-progress, and complete) trades. The more successful traders, the more top the trader.    
     
 ~~US13.01.01~~    
@@ -103,7 +103,19 @@ As an borrower, I want to search/browse the inventories of my friends by textual
 ~~US03.02.01~~   
 As an owner, any of my publicly shared items will be browse able / searchable by my friends.   
  
-
+# New Functionality - Option One (No One Assigned to This)
+## Deferred to Part 7   
+US11.01.01   
+As an owner, I want to have a default geolocation (Lat/Long) that will be assigned to my items.   
+      
+US11.02.01   
+As a user, I should be able to search for items near my current location (GPS or Lat/long). E.g. hammers within 2 km.   
+    
+US11.03.01   
+As an owner, I should be able use the GPS to determine my geolocation.     
+    
+US11.04.01   
+As an owner, I should be able to specifically edit the geolocation of each individual item -- items could be located in different locations. 
 
 
 
