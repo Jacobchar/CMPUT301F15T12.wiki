@@ -93,10 +93,10 @@ As an owner or borrower, I can browse all past and current trades involving me.
 As an owner or borrower, I can browse all past and current trades involving me as either borrower or owner. I should look at my trades and trades offered to me.
 
 ###Complete week of Nov 23 to 29  
-US04.05.01  
+~~US04.05.01~~  
 As a borrower or owner, when composing a trade or counter-trade I can edit the trade.  
 
-US04.07.01  
+~~US04.07.01~~  
 As an owner, if I accept a trade both parties will be emailed all trade and item information relevant to the trade, as well owner comments for how to continue on with the trade.  
 
 # 4. Browsing: Using Elasticsearch (BackEnd: Dominic & Jake) (FrontEnd: Mason & David)
