@@ -1,5 +1,5 @@
 # Final Release Planning: To Be Completed By November 30th, 2015
-Note: Photo Functionality and Elastisearch partial matching in friends list to be deferred to November 7th.
+## Note: Photo Functionality and Elastisearch partial matching in friends list to be deferred to November 7th.
 # Mason:
 ### Friends List:
 ~~Get Friends Saving to Server Properly~~    
