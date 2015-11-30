@@ -54,7 +54,7 @@ As a borrower, if photo downloads are disabled, I want the option of manually ch
 ~~US04.05.01~~    
 As a borrower or owner, when composing a trade or counter-trade I can edit the trade.    
     
-US04.07.01    
+~~US04.07.01~~    
 As an owner, if I accept a trade both parties will be emailed all trade and item information relevant to the trade, as well owner comments for how to continue on with the trade.  
     
 ~~US04.01.01~~   
